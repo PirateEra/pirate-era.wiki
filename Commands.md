@@ -1,0 +1,1 @@
+All Commands, used in Pirate-Era
