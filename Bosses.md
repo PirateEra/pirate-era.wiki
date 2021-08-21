@@ -33,3 +33,9 @@ To start a Boss fight, type **/PEbossmenu**.
 Each Boss costs 500 currency to start.
 
 ![](https://i.postimg.cc/Hsv1ZKcB/image.png)
+
+When a boss fight is started, the player/s are teleported into a room where they must fight the Boss.
+
+If a player dies, they are unable to re-join the battle and will have to wait for their party to finish.
+
+You are unable to use certain commands in the Boss fight, the command to leave the Boss Fight is **/PEleaveboss**
