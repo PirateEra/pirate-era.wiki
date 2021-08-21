@@ -18,4 +18,16 @@ Description: Opens the class menu, you use this menu to select your class, or un
 
 **/PEgps**
 
-Description: Use this command to toggle your gps without opening the campaign menu
+Description: Use this command to toggle your gps without opening the campaign menu.
+
+**/PEshop**
+
+Description: Use this command to open the shop and buy helpful items with your balance.
+
+**/PEtravel**
+
+Description: Use this command to travel between islands, so you can finish the campaign or meet other players.
+
+**/PEvault**
+
+Description: Use this command to open your personal vault.
