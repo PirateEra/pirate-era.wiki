@@ -8,3 +8,19 @@ These 5 Different stats are:
 - Willpower
 - Stamina
 - Mind
+Each of these stats has a different purpose
+
+**HP:**
+This simply boosts your maximum health points
+
+**Strength:**
+Upgrading this **boosts your Melee strength ONLY** this means your punches increase in damage, and any attacks done by pushing also increase in damage. This includes hitting with weapons and using any weapon skills.
+
+**Willpower:**
+Upgrading this stat **increases your Skill Damage**, this means your skills increase in damage (keep in mind that weapon skills are different). Also keep in mind that **Stamina take per skill is based on willpower**. This means that upgrading this stat will increase your stamina take when using skills.
+
+**Stamina:**
+This stat increases your maximum amount of stamina. This is helpful when you have a big amount of willpower.
+
+**Mind:**
+This stat increases your health and stamina regeneration. This stat is very helpful when you have a big amount of HP/Stamina. It is also needed to start regenerating your HP naturally.
