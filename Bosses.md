@@ -1,4 +1,3 @@
-# Bosses
 Bosses are late/endgame enemies which can give you drops specific to each boss.
 
 There are two types of bosses:
