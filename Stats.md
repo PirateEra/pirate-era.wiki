@@ -32,6 +32,8 @@ This stat increases your health and stamina regeneration. This stat is very help
 **Haki (Armament Offensive):**
 This stat is upgrade able after you beat Marine ford. This stat increases your overall damage, the stat itself is a multiplier. So you multiple any damage you do times the amount of haki you own. Meaning that if you do 10 damage, and your haki is at 1.3x you now do 13 damage.
 
+**You need this upgrade to hit logia users!**
+
 Max: 1.3x
 
 **Haki (Armament Defensive):**
