@@ -28,4 +28,5 @@ This stat increases your health and stamina regeneration. This stat is very help
 
 To Levelup your stats use the **/PEplayer** command, after using this command you will see a menu that looks like this.
 ![](https://i.postimg.cc/NMVWnGjx/playermenu.png)
+
 You can then use your Training points in this menu, to levelup your stats.
