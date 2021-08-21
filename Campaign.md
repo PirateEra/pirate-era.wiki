@@ -18,10 +18,10 @@ The **Toggle GPS** icon will toggle a GPS which will lead you to your boss.
 <br>
 The "No World" text means that your boss is in another place. Use **/PETravel** to travel to another island.
 <br>
-Additionally, you can also use **/PEgps** to toggle the GPS without going into your campaign menu.
+Additionally, you can also use **/PEGps** to toggle the GPS without going into your campaign menu.
 
 
-To open the campaign menu, type /PEcampaign.
+To open the campaign menu, type /PECampaign.
 
 ![](https://i.postimg.cc/gktTzsjt/image.png)
 
