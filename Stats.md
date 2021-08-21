@@ -1,6 +1,7 @@
 Pirate-Era works with a stat system, within Pirate-Era your character can grow in 5 different stats.
 
 The maximum points per stat is 200, and everytime you level up your stats 25 times the cost increases by 2 Training points
+
 These 5 Different stats are:
 - HP
 - Strength
