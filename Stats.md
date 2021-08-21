@@ -25,3 +25,7 @@ This stat increases your maximum amount of stamina. This is helpful when you hav
 
 **Mind:**
 This stat increases your health and stamina regeneration. This stat is very helpful when you have a big amount of HP/Stamina. It is also needed to start regenerating your HP naturally.
+
+To Levelup your stats use the **/PEplayer** command, after using this command you will see a menu that looks like this.
+![](https://i.postimg.cc/NMVWnGjx/playermenu.png)
+You can then use your Training points in this menu, to levelup your stats.
