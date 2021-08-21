@@ -8,4 +8,3 @@ These 5 Different stats are:
 - Willpower
 - Stamina
 - Mind
-https://i.postimg.cc/yxLCgRRP/pelogoo.png
