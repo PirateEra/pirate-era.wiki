@@ -1,5 +1,12 @@
 Pirate-Era works with a stat system, within Pirate-Era your character can grow in 5 different stats.
 
+# The menu
+To Levelup your stats use the **/PEplayer** command, after using this command you will see a menu that looks like this.
+![](https://i.postimg.cc/NMVWnGjx/playermenu.png)
+
+You can then use your Training points in this menu, to levelup your stats.
+
+# Stats explanations
 These 5 Different stats are:
 - HP
 - Strength
@@ -13,6 +20,8 @@ These 5 Different stats are:
 The maximum points per stat is 200, and everytime you level up your stats 25 times the cost increases by 2 Training points
 
 Each of these stats has a different purpose
+
+### Normal Stats
 
 **HP:**
 This simply boosts your maximum health points
@@ -28,6 +37,8 @@ This stat increases your maximum amount of stamina. This is helpful when you hav
 
 **Mind:**
 This stat increases your health and stamina regeneration. This stat is very helpful when you have a big amount of HP/Stamina. It is also needed to start regenerating your HP naturally.
+
+### Haki
 
 **Haki (Armament Offensive):**
 This stat is upgrade able after you beat Marine ford. This stat increases your overall damage, the stat itself is a multiplier. So you multiple any damage you do times the amount of haki you own. Meaning that if you do 10 damage, and your haki is at 1.3x you now do 13 damage.
@@ -45,8 +56,3 @@ Max: 1.3x
 This stat is upgrade able after you beat Marine ford. This stat allows you to dodge any damage done to you by a random chance. The amount of haki you own for it resembles your dodge chance.
 
 Max: 10%
-
-To Levelup your stats use the **/PEplayer** command, after using this command you will see a menu that looks like this.
-![](https://i.postimg.cc/NMVWnGjx/playermenu.png)
-
-You can then use your Training points in this menu, to levelup your stats.
