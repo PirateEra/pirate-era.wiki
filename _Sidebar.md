@@ -2,7 +2,7 @@
 ### [Commands](https://github.com/PirateEra/pirate-era/wiki/Commands)
 ### [How to gain training-points](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-training-points)
 ### [Your PEplayer](https://github.com/PirateEra/pirate-era/wiki/PEPlayer)
-### [Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
+### [The Pirate-Era Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### [How to use skills](https://github.com/PirateEra/pirate-era/wiki/How-to-use-skills)
