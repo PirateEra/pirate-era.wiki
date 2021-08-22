@@ -29,7 +29,18 @@ Additionally, you can also use **/PEGps** to toggle the GPS without going into y
 
 ## Rewards and amount of missions
 
+Currently Pirate-Era Features 88 campaign missions.
+
+Upon completing a campaign mission for the first time you gain the following rewards:
+
+- 50$ added to your balance (/balance)
+- 50 Training points
+
 ### Replaying missions
 After beating a campaign missions it is possible to replay the mission, to do so simply type **/PEreplay** whilst standing on a boss block.
+
+**Rewards:**
+- 10$ added to your balance (/balance)
+- 25 Training points
 
 
