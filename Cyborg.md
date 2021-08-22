@@ -6,9 +6,9 @@ The 4 Cyborg moves in order are:
 - Radical beam
 - General Cyborg
 
-**Pound Phoenix:**
+**Strong right:**
 
-Description: The User shoots out a forward sword slash that deals knockback and damages the opponent.
+Description: The User shoots out his fist, with a chain attached to it.
 
 Damage: Equal to willpower damage
 
@@ -18,38 +18,40 @@ Range: 20 blocks
 
 Cooldown: 3 Seconds
 
-**Oni Giri:**
+**Weapons left:**
 
-Description: The user jumps forward damaging any enemy he passes.
+Description: The user shoots 6 bullets from his hand, and finishes it off with a missile that explodes on impact.
 
-Damage: Equal to willpower damage
-
-Stamina: Equal to willpower damage
-
-Cooldown: 5 Seconds
-
-**Dragon Twister:**
-
-Description: The user spawns a tornado, that damages any enemy in the area.
-
-Damage: Equal to willpower damage
+Damage: 50% of willpower damage per bullet, and 100% willpower damage with the missile.
 
 Stamina: Equal to willpower damage
 
-Duration: 5 seconds
+Cooldown: 8 Seconds
 
-Range: 5 blocks from the center of the tornado
+**Radical beam:**
 
-Cooldown: 10 Seconds
+Description: The user charges up a big beam, that he then fires from his hands damaging anyone within its reach (can hit same target multiple times).
 
-**Asura:**
+Damage: Equal to 200% willpower damage per hit.
 
-Description: The user concentrates, to gain a demon reflection behind him that gives him a physical boost.
+Stamina: Equal to willpower damage
+
+Charge time: 3.5 seconds
+
+Range: 40 blocks
+
+Cooldown: 8 Seconds
+
+**General Cyborg:**
+
+Description: The user turns into a huge cyborg which gives him a defensive boost. He also shoots out 18 bullets and 3 missiles.
+
+Damage: 50% of willpower damage per bullet, and 100% willpower damage with the missile.
 
 Stamina: 200% of willpower damage
 
-Duration: 25 seconds
+Duration: 7.5 seconds
 
-Cooldown: 60 Seconds
+Cooldown: 30 Seconds
 
-Buff: 1.25x Damage boost and Speed 3
+Buff: Reduce damage by 75%.
