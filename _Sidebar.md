@@ -6,6 +6,7 @@
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### Class Explanations
 [Blackleg Style](https://github.com/PirateEra/pirate-era/wiki/Black-leg-style)
+[Swordsman](https://github.com/PirateEra/pirate-era/wiki/Swordsman)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Devil Fruits
