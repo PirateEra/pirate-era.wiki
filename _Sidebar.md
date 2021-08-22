@@ -10,6 +10,8 @@
 [Swordsman](https://github.com/PirateEra/pirate-era/wiki/Swordsman)
 
 [Sniper](https://github.com/PirateEra/pirate-era/wiki/Sniper)
+
+[Cyborg](https://github.com/PirateEra/pirate-era/wiki/Cyborg)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Devil Fruits
