@@ -12,6 +12,10 @@ Description: Opens the player menu that you use to levelup your stats
 
 Description: Opens the campaign menu, you use this menu to spawn in campaign bosses, or active your GPS
 
+**/PEreplay**
+
+Description: Use this command on top of a boss block to replay a campaign mission.
+
 **/PEclass**
 
 Description: Opens the class menu, you use this menu to select your class, or unlock/select your class moves.
