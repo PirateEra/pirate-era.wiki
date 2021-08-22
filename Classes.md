@@ -2,7 +2,7 @@ Pirate-Era works with a class system. Each class contains different special abil
 
 Unlocking a new class requires 1000 TP, this allows you to unlock four abilities of this class, with the first skill already unlocked.
 
-When you unlock a class, the old one will still exist. and you can switch back and fourth between classes, without losing any progress.
+**When you unlock a class, the old one will still exist. and you can switch back and fourth between classes, without losing any progress.**
 
 The skill costs for every class goes as follow:
 * 2nd Skill = 500 TP
