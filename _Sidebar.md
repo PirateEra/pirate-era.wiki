@@ -1,5 +1,6 @@
 # [Home](https://github.com/PirateEra/pirate-era/wiki)
 ### [Commands](https://github.com/PirateEra/pirate-era/wiki/Commands)
+### [How to gain training-points](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-training-points)
 ### [Player stats](https://github.com/PirateEra/pirate-era/wiki/Stats)
 ### [Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ## Classes
