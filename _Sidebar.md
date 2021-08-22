@@ -12,6 +12,8 @@
 [Sniper](https://github.com/PirateEra/pirate-era/wiki/Sniper)
 
 [Cyborg](https://github.com/PirateEra/pirate-era/wiki/Cyborg)
+
+[Weather-Art](https://github.com/PirateEra/pirate-era/wiki/Weather-Art)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Devil Fruits
