@@ -4,6 +4,8 @@
 ### [Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
+### Class Explanations
+[Blackleg Style](https://github.com/PirateEra/pirate-era/wiki/Black-leg-style)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Devil Fruits
