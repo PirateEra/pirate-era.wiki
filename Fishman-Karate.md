@@ -10,54 +10,44 @@ The 4 Fishman Karate moves in order are:
 
 **Tile punch:**
 
-Description: The User creates a small gust sword infront of them, that knocksback and damages any opponents within range.
+Description: The User punches to air to create a small shockwave that damages any enemies struck by it.
 
 Damage: Equal to willpower damage
 
 Stamina: 50% of willpower damage
 
-Range: 5 blocks
+Range: 4 blocks
 
-Duration: 3 Seconds
-
-Cooldown: 5 Seconds
+Cooldown: 3 Seconds
 
 **Shark brick fist:**
 
-Description: The user starts a thunderstorm around them, that stuns and damages anyone in their area 3 seconds after its been casted.
+Description: The user shoots a waterstream forward in the shape of a shark, the user then rides along the shark damaging anyone they pass by.
 
 Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Range: 20 blocks from the caster
-
-Stun Duration: 1 second
-
-Cooldown: 10 Seconds
+Cooldown: 5 Seconds
 
 **Ocean splitter:**
 
-Description: The user shoots out a fire ball that explodes upon impact, it burns and damages anyone in the explosion area.
+Description: The user splits water infront of them, damaging anyone hit by the water stream created from it.
 
 Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Range: 20 blocks
+Range: 30 blocks
 
-Explosion range: 5 blocks
-
-Burn duration: 2 seconds
-
-Cooldown: 8 Seconds
+Cooldown: 6 Seconds
 
 **Secret Technique:**
 
-Description: The user dissapears, and becomes unable to damage any enemies.the user leaves a clone behind upon dissapearing.
+Description: The user concentrates the water around them and shoots out 6 water sharks whilst standing still.
+
+Damage: Equal to willpower damage (for every shark).
 
 Stamina: 200% of willpower damage
 
-Duration: 5 seconds
-
-Cooldown: 25 Seconds
+Cooldown: 30 Seconds
