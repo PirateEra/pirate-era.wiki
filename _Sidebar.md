@@ -14,6 +14,8 @@
 [Cyborg](https://github.com/PirateEra/pirate-era/wiki/Cyborg)
 
 [Weather-Art](https://github.com/PirateEra/pirate-era/wiki/Weather-Art)
+
+[Fishman-Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Devil Fruits
