@@ -25,6 +25,6 @@ To open the campaign menu, type /PECampaign.
 
 ![](https://i.postimg.cc/gktTzsjt/image.png)
 
-After beating a campaign missions it is possible to replay the mission, to do so simply type /**PEreplay ** whilst standing on a boss block.
+After beating a campaign missions it is possible to replay the mission, to do so simply type **/PEreplay** whilst standing on a boss block.
 
 
