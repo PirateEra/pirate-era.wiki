@@ -3,7 +3,7 @@
 ### [Player stats](https://github.com/PirateEra/pirate-era/wiki/Stats)
 ### [Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ## Bosses
-[Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
+#[Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Classes
-[Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
+#[Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ## Devil Fruits
