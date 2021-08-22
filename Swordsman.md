@@ -6,45 +6,45 @@ The 4 Swordsman moves in order are:
 - Dragon Twister
 - Asura
 
-Collier:
+**Pound Phoenix:**
 
-Description: A small forward dash, with your leg out. The leg dissapears once you damage someone with it.
+Description: The User shoots out a forward sword slash that deals knockback and damages the opponent.
 
 Damage: Equal to willpower damage
 
 Stamina: 50% of willpower damage
 
+Range: 20 blocks
+
 Cooldown: 3 Seconds
 
-Party table:
+**Oni Giri:**
 
-Description: The user spins around in a circle, with both of his legs out harming anyone hit by the legs.
+Description: The user jumps forward damaging any enemy he passes.
 
 Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Duration: 1 second
+Cooldown: 5 Seconds
 
-Range: 6 blocks from the center
+**Dragon Twister:**
 
-Cooldown: 3 Seconds
-
-Amour shot:
-
-Description: The user moves extremely fast behind his enemy, to then kick them in the back.
+Description: The user spawns a tornado, that damages any enemy in the area.
 
 Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Range: 15 blocks
+Duration: 5 seconds
 
-Cooldown: 6 Seconds
+Range: 5 blocks from the center of the tornado
 
-Diable Jambe:
+Cooldown: 10 Seconds
 
-Description: The user spins in a circle to set his leg on fire, this then grants him a physical boost.
+**Asura:**
+
+Description: The user concentrates, to gain a demon reflection behind him that gives him a physical boost.
 
 Stamina: 200% of willpower damage
 
