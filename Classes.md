@@ -12,5 +12,3 @@ The skill costs for every class goes as follow:
 To open your class menu, use the **/PEclass** command. The menu should look like this (might contain a few more classes by now).
 
 ![](https://i.postimg.cc/PJMcvdRz/image.png)
-
-![](https://cdn.discordapp.com/attachments/320239710935187456/879018330021838888/partytable.gif)
