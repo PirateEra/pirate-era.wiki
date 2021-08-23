@@ -23,10 +23,15 @@
 
 ### Bonus Moves
 [Geppo](https://github.com/PirateEra/pirate-era/wiki/Geppo)
+
 [Soru](https://github.com/PirateEra/pirate-era/wiki/Soru)
+
 [Tekkai](https://github.com/PirateEra/pirate-era/wiki/Tekkai)
+
 [Rankyaku](https://github.com/PirateEra/pirate-era/wiki/Rankyaku)
+
 [Armament Haki](https://github.com/PirateEra/pirate-era/wiki/Armament-haki)
+
 [Conquers Haki](https://github.com/PirateEra/pirate-era/wiki/Conquers-haki)
 
 ## Weapons
