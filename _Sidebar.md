@@ -20,6 +20,7 @@
 
 [Fishman Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
 ## Weapons
+### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
 ## Devil Fruits
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
