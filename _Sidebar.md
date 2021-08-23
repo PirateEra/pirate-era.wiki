@@ -7,6 +7,7 @@
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### [How to use skills](https://github.com/PirateEra/pirate-era/wiki/How-to-use-skills)
+### [How to gain in game money](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-money-(in-game-balance))
 ### Class Explanations
 [Blackleg Style](https://github.com/PirateEra/pirate-era/wiki/Black-leg-style)
 
