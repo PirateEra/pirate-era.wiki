@@ -18,9 +18,11 @@
 
 [Weather Art](https://github.com/PirateEra/pirate-era/wiki/Weather-Art)
 
+[Fishman Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
+
 ### Bonus Moves
 
-[Fishman Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
+
 ## Weapons
 ### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
 ## Devil Fruits
