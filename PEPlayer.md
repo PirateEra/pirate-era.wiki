@@ -46,16 +46,19 @@ This stat is upgrade able after you beat Marine ford. This stat increases your o
 **You need this upgrade to hit logia users!**
 
 Cost: 1000 TP per upgrade
+
 Max: 1.3x
 
 **Haki (Armament Defensive):**
 This stat is upgrade able after you beat Marine ford. This stat increases your overall defense, the stat itself is a multiplier. So you multiple any damage you take times the amount of haki you own. Meaning that if you take 10 damage, and your haki is at 1.3x you now take 7 damage.
 
 Cost: 1000 TP per upgrade
+
 Max: 1.3x
 
 **Haki (Observation):**
 This stat is upgrade able after you beat Marine ford. This stat allows you to dodge any damage done to you by a random chance. The amount of haki you own for it resembles your dodge chance.
 
 Cost: 1000 TP per upgrade
+
 Max: 10%
