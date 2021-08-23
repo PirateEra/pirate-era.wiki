@@ -18,6 +18,8 @@
 
 [Weather Art](https://github.com/PirateEra/pirate-era/wiki/Weather-Art)
 
+### Bonus Moves
+
 [Fishman Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
 ## Weapons
 ### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
