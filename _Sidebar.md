@@ -4,10 +4,10 @@
 ### [Your PEplayer](https://github.com/PirateEra/pirate-era/wiki/PEPlayer)
 ### [The Pirate-Era Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ### [How to travel](https://github.com/PirateEra/pirate-era/wiki/Travelling)
+### [How to gain in game money](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-money-(in-game-balance))
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### [How to use skills](https://github.com/PirateEra/pirate-era/wiki/How-to-use-skills)
-### [How to gain in game money](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-money-(in-game-balance))
 ### Class Explanations
 [Blackleg Style](https://github.com/PirateEra/pirate-era/wiki/Black-leg-style)
 
@@ -22,7 +22,12 @@
 [Fishman Karate](https://github.com/PirateEra/pirate-era/wiki/Fishman-Karate)
 
 ### Bonus Moves
-
+[Geppo](https://github.com/PirateEra/pirate-era/wiki/Geppo)
+[Soru](https://github.com/PirateEra/pirate-era/wiki/Soru)
+[Tekkai](https://github.com/PirateEra/pirate-era/wiki/Tekkai)
+[Rankyaku](https://github.com/PirateEra/pirate-era/wiki/Rankyaku)
+[Armament Haki](https://github.com/PirateEra/pirate-era/wiki/Armament-haki)
+[Conquers Haki](https://github.com/PirateEra/pirate-era/wiki/Conquers-haki)
 
 ## Weapons
 ### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
