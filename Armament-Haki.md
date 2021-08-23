@@ -16,6 +16,7 @@ Unlock cost:
 - 2000 TP for level 1
 - 4000 TP for level 2
 - 6000 TP for level 3
+
 Requirements:
 - Beat rob lucci (campaign mission)
 - For level 2 you have to unlock level 1 first
