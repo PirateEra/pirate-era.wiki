@@ -22,6 +22,7 @@
 ## Weapons
 ### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
 ## Devil Fruits
+### [Devil fruit system](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
