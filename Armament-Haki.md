@@ -1,4 +1,4 @@
-Description: The user coats his weapon or fists in armament haki to deal more damage
+Description: The user coats his weapon or fists in armament haki to deal more damage. This move has 3 different levels.
 
 Cooldown: 20 Seconds
 
