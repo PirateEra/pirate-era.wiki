@@ -36,6 +36,7 @@
 
 ## Weapons
 ### [Weapon system](https://github.com/PirateEra/pirate-era/wiki/Weapons)
+[Shop weapons](https://github.com/PirateEra/pirate-era/wiki/Shop-Weapons)
 ## Devil Fruits
 ### [Devil fruit system](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### All fruits
