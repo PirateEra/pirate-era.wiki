@@ -15,6 +15,7 @@ Your offhand slot is the slot right next to where your player shows in your inve
 Weapons in Pirate-Era can be obtained in multiple ways
 
 The ways to obtain them are:
+- Buy them in the /PEshop
 - Get them as boss drops, If the boss holds the weapon then he drops the weapon, with a 1 in 200 chance (this chance is for most weapons).
 - Win them at a auction
 - Buy them from the Black market
