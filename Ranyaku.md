@@ -6,7 +6,7 @@ Damage: Equal to Willpower damage
 
 Stamina: 50% of willpower damage
 
-Range: 25 blocks
+Range: 30 blocks
 
 Unlock cost: 750 TP
 
