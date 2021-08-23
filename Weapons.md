@@ -1,0 +1,1 @@
+Pirate-Era has a pretty strange weapon system. This is because **weapons don't actually deal more damage**. They do however give you the potential to deal more damage per second, and hit people from further range or knock them back.
