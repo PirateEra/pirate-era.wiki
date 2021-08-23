@@ -3,6 +3,7 @@
 ### [How to gain training-points](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-training-points)
 ### [Your PEplayer](https://github.com/PirateEra/pirate-era/wiki/PEPlayer)
 ### [The Pirate-Era Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
+### [How to travel](https://github.com/PirateEra/pirate-era/wiki/Travelling)
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### [How to use skills](https://github.com/PirateEra/pirate-era/wiki/How-to-use-skills)
