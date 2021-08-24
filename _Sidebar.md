@@ -40,6 +40,8 @@
 [Shop weapons](https://github.com/PirateEra/pirate-era/wiki/Shop-Weapons)
 
 [East blue weapons](https://github.com/PirateEra/pirate-era/wiki/East-blue-weapons)
+
+[Grandline weapons](https://github.com/PirateEra/pirate-era/wiki/Grandline-Weapons)
 ## Devil Fruits
 ### [Devil fruit system](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### All fruits
