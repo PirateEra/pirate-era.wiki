@@ -58,7 +58,7 @@ Activatable move: Hard punch (deals knockback to the enemy)
 
 Move cooldown: 3 Seconds
 
-Shift move: Weighted punch (User damages and knocks back their opponent)
+Shift move: 360 Weighted punch (User spins in a circle to damage and knock back their opponent)
 
 Damage: Equal to Strength
 
