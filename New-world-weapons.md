@@ -141,3 +141,73 @@ Range: 15 blocks
 Stun duration: 2 seconds
 
 Cooldown: 10 Seconds
+
+**Karakuri Sword**
+
+Dropped by: Holdem
+
+Activatable move: Flame slice (the user extends his sword covered in flames to damage the enemy)
+
+Move cooldown: 3 Seconds
+
+Shift move: Hellfire's Edge (the user extends his sword, and whilst it extended he guides it towards the enemy to harm him with flames)
+
+Damage: Equal to Strength
+
+Stamina: Equal to Strength
+
+Range: 20 blocks
+
+Burn duration: 2 seconds
+
+Cooldown: 10 Seconds
+
+**X-Drake's Sword**
+
+Dropped by: X Drake
+
+Activatable move: Sword slice
+
+Move cooldown: 3 Seconds
+
+Shift move: Sword Slice (longer range)
+
+Damage: Equal to Strength
+
+Stamina: Equal to Strength
+
+Range: 15 blocks
+
+Cooldown: 10 Seconds
+
+**X-Drake's Axe**
+
+Dropped by: X Drake
+
+Activatable move: Sword slice
+
+Move cooldown: 3 Seconds
+
+Shift move: Axe dash (the user dashes forward damaging anyone he passes)
+
+Damage: Equal to Strength
+
+Stamina: Equal to Strength
+
+Cooldown: 10 Seconds
+
+**Plague revolver**
+
+Dropped by: Queen
+
+Activatable move: Bullet shot
+
+Move cooldown: 1 Second
+
+Shift move: Plague bullet
+
+Damage: 3 times 50% of strength (total of 150% of strength damage)
+
+Stamina: Equal to Strength
+
+Cooldown: 10 Seconds
