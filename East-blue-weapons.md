@@ -64,6 +64,8 @@ Damage: Equal to Strength
 
 Stamina: Equal to Strength
 
+Range: 3 blocks from center
+
 Cooldown: 10 Seconds
 
 **Don Krieg's Spear**
