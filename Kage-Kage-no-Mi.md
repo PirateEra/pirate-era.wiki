@@ -23,9 +23,11 @@ Cooldown: 5 Seconds
 
 **Shadow warrior:**
 
-Description: The user grabs the clouds with his strings, to propel forward. This allows him to essentially fly.
+Description: The user turns into shadow form, to move quickly. If he looks at a block he teleports, otherwise he dashes forward.
 
-Stamina: 10 per swing
+Range: 30 blocks (this is from how far u can look at a block and teleport to it)
+
+Stamina: Equal to willpower damage.
 
 Duration: 1 second
 
