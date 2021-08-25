@@ -50,6 +50,7 @@
 ### [Devil fruit system](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### All fruits
 Paramecia
+[Ito Ito no Mi](https://github.com/PirateEra/pirate-era/wiki/Ito-Ito-no-Mi)
 
 Logia
 
