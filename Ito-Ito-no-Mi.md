@@ -6,7 +6,7 @@ The 4 Ito Ito no Mi moves in order are:
 - Fullbright
 - Birdcage
 
-**Collier:**
+**Bullet string:**
 
 Description: A small forward dash, with your leg out. The leg dissapears once you damage someone with it.
 
@@ -16,7 +16,7 @@ Stamina: 50% of willpower damage
 
 Cooldown: 3 Seconds
 
-**Party table:**
+**Sky's path:**
 
 Description: The user spins around in a circle, with both of his legs out harming anyone hit by the legs.
 
@@ -30,7 +30,7 @@ Range: 6 blocks from the center
 
 Cooldown: 3 Seconds
 
-**Amour shot:**
+**Fullbright:**
 
 Description: The user moves extremely fast behind his enemy, to then kick them in the back.
 
@@ -42,7 +42,7 @@ Range: 15 blocks
 
 Cooldown: 6 Seconds
 
-**Diable Jambe:**
+**Birdcage:**
 
 Description: The user spins in a circle to set his leg on fire, this then grants him a physical boost.
 
