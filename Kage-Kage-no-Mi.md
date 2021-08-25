@@ -8,15 +8,18 @@ The 4 Kage Kage no Mi moves in order are:
 
 **Shadow cutter:**
 
-Description: The user shoots out a string from his finger that acts like a bullet.
+Description: The user cuts off their enemies shadow dealing damage to them. If it is a player, they lose their shadow and a game of tag begins.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage, after that every 3 seconds they deal willpower damage aslong as the target has no shadow.
+- The damage is not dealt when the target with no shadow is not standing in sunlight (has a roof above their head or its night time)
+- The target can return their shadow, by dealing damage to the shadow fruit user.
+- If the target moves away 80 blocks from the shadow user, their shadow is also returned.
 
-Stamina: 25% of willpower damage
+Stamina: 50% of willpower damage
 
-Range: Depends on the aim of the user, usually around 25-30 blocks
+Range: 3 blocks around the user. (this is the cut length)
 
-Cooldown: 0.5 Seconds
+Cooldown: 5 Seconds
 
 **Shadow warrior:**
 
