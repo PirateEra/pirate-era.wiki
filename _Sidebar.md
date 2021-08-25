@@ -44,6 +44,8 @@
 [Grandline weapons](https://github.com/PirateEra/pirate-era/wiki/Grandline-Weapons)
 
 [New world weapons](https://github.com/PirateEra/pirate-era/wiki/New-world-weapons)
+
+[Boss Weapons](https://github.com/PirateEra/pirate-era/wiki/Boss-Weapons)
 ## Devil Fruits
 ### [Devil fruit system](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### All fruits
