@@ -124,7 +124,7 @@ Cooldown: 10 Seconds
 
 **Shusui**
 
-Dropped by: Ryuma (1/500 chance, this weapon is an exception to the normal 1/200 drop chance)
+Dropped by: Ryuma (1/500 chance, this weapon is an exception to the normal 1/200 drop chance), can also be found in a zoro boss treasurechest
 
 Activatable move: Sword slice (black and red version)
 
