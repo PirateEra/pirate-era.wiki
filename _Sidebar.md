@@ -53,6 +53,8 @@ Paramecia
 
 [Ito Ito no Mi](https://github.com/PirateEra/pirate-era/wiki/Ito-Ito-no-Mi)
 
+[Kage Kage no Mi](https://github.com/PirateEra/pirate-era/wiki/Kage-Kage-no-Mi)
+
 Logia
 
 Zoan
