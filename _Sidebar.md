@@ -59,6 +59,8 @@ Paramecia
 
 [Ope Ope no Mi](https://github.com/PirateEra/pirate-era/wiki/Ope-Ope-no-Mi)
 
+[Doku Doku no Mi](https://github.com/PirateEra/pirate-era/wiki/Doku-Doku-no-Mi)
+
 Logia
 
 Zoan
