@@ -33,8 +33,6 @@ Stamina: Equal to willpower damage.
 
 Range: 30 blocks (this is from how far u can look at a block and teleport to it)
 
-Duration: 1 second
-
 Cooldown: 
 - 0 Seconds when not in combat
 - 1 seconds when inside of a claimed area
