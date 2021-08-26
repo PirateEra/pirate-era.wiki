@@ -33,7 +33,7 @@ Cooldown:
 
 **Fullbright:**
 
-Description: The user sends a 5 stringged attack forward towards his enemies, that makes them bleed out.
+Description: The user sends a 5 stringed attack forward towards his enemies, that makes them bleed out.
 
 Damage: Equal to willpower damage (but in a series of 3 hits)
 
