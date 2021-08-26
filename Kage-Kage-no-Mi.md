@@ -25,9 +25,13 @@ Cooldown: 5 Seconds
 
 Description: The user turns into shadow form, to move quickly. If he looks at a block he teleports, otherwise he dashes forward.
 
-Range: 30 blocks (this is from how far u can look at a block and teleport to it)
+Damage: Equal to willpower damage (where you appear after teleporting, or anyone you pass during your dash)
+
+Debuff: You blind the people you damage, for 4 seconds aswell.
 
 Stamina: Equal to willpower damage.
+
+Range: 30 blocks (this is from how far u can look at a block and teleport to it)
 
 Duration: 1 second
 
@@ -38,28 +42,28 @@ Cooldown:
 
 **Brick bat:**
 
-Description: The user sends a 5 stringged attack forward towards his enemies, that makes them bleed out.
+Description: The user sends multiple shadow bats forward, that blind and damage an enemy.
 
-Damage: Equal to willpower damage (but in a series of 3 hits)
+Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
+Debuff: 5 seconds of blindess for the target.
+
 Range: 25 blocks
 
-Cooldown: 3 Seconds
+Cooldown: 5 Seconds
 
 **Shadow asgard:**
 
-Description: The user stands still to create a birdcage, that traps himself, and enemies inside.
+Description: The user consumes any shadows he is holding, to turn into a stronger version of himself.
+
+Buff: Speed 3, and a strength multiplier of 0.1 per shadow, with a maximum of x2.
 
 Stamina: 200% of willpower damage
 
-Cage size: 15 blocks from the center
+Duration: 25 seconds
 
-Damage on cage exit: 25
-
-Duration: 20 seconds
-
-Cooldown: 30 Seconds
+Cooldown: 60 Seconds
 
 Buff: 1.5x Damage for the birdcage user, when inside of the cage.
