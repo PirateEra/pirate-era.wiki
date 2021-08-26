@@ -55,7 +55,9 @@ Paramecia
 
 [Kage Kage no Mi](https://github.com/PirateEra/pirate-era/wiki/Kage-Kage-no-Mi)
 
-[Nikyu Nikyu no mi](https://github.com/PirateEra/pirate-era/wiki/Nikyu-Nikyu-no-mi)
+[Nikyu Nikyu no Mi](https://github.com/PirateEra/pirate-era/wiki/Nikyu-Nikyu-no-mi)
+
+[Ope Ope no Mi](https://github.com/PirateEra/pirate-era/wiki/Ope-Ope-no-Mi)
 
 Logia
 
