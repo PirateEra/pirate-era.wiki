@@ -65,6 +65,8 @@ Paramecia
 
 [Gura Gura no Mi](https://github.com/PirateEra/pirate-era/wiki/Gura-Gura-no-Mi)
 
+[Gomu Gomu no Mi](https://github.com/PirateEra/pirate-era/wiki/Gomu-Gomu-no-Mi)
+
 Logia
 
 Zoan
