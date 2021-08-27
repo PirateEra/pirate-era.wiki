@@ -69,6 +69,8 @@ Paramecia
 
 Logia
 
+[Mera Mera no Mi](https://github.com/PirateEra/pirate-era/wiki/Mera-Mera-no-Mi)
+
 Zoan
 
 ## Bosses
