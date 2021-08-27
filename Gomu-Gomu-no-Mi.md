@@ -163,4 +163,32 @@ Cooldown: 10 Seconds
 
 Amount of fists thrown: 6
 
+**Culverin:**
+
+Description: The user shoots out his fists, that bounces from enemy to enemy and also finds enemies on its own.
+
+Damage: Equal to willpower damage per user hit
+
+Max targets: 10
+
+Stamina: Equal to willpower damage
+
+Range: 25 blocks
+
+Cooldown: 10 Seconds
+
 ### Gear switching
+
+For gomu gomu no mi, the crouch move allows the user to switch between gears.
+
+Gear second:
+- Allows the user to use the gear second moveset
+- Gives the user speed 4
+
+Gear third:
+- Allows the user to use the gear third moveset
+
+Gear fourth:
+- Gives the user 50% damage reduction
+- Gives the user 1.25x damage buff
+- gives the user access to the gear fourth moveset
