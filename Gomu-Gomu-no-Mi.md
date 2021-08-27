@@ -1,6 +1,7 @@
 The Gomu Gomu no Mi is one of the Devil Fruit classes you can choose in Pirate-Era.
 
 The 4 Gomu Gomu no Mi moves in order are:
+
 Pistol variants:
 - Gum gum pistol
 - Gear second pistol
