@@ -181,14 +181,14 @@ Cooldown: 10 Seconds
 
 For gomu gomu no mi, the crouch move allows the user to switch between gears.
 
-Gear second:
+**Gear second:**
 - Allows the user to use the gear second moveset
 - Gives the user speed 4
 
-Gear third:
+**Gear third:**
 - Allows the user to use the gear third moveset
 
-Gear fourth:
+**Gear fourth:**
 - Gives the user 50% damage reduction
 - Gives the user 1.25x damage buff
 - gives the user access to the gear fourth moveset
