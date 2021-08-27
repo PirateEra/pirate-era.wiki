@@ -54,7 +54,7 @@ Description: The user stretches his arm to punch someone with range. This time t
 
 Damage: Equal to willpower damage
 
-Stamina: 50% of willpower damage
+Stamina: Equal to willpower damage
 
 Range: 30 blocks
 
@@ -117,14 +117,50 @@ Cooldown: 0 seconds
 
 ### Gattling moves
 
-Description: The user stands on the floor, and creates a earthquake of blocks from left to right to hurt his enemies with.
+**Gum gum gattling:**
 
-Damage: Equal to willpower damage
+Description: The user stretches his arm and punches his enemy a bunch of times to create a gattling type technique.
 
-Range: 15 blocks in each direction of the user
+Damage: 50% of willpower damage per fist
 
-Stamina: 200% of willpower damage
+Stamina: Equal to willpower damage
 
-Cooldown: 15 seconds
+Range: 25 blocks per fist
+
+Cooldown: 10 Seconds
+
+Speed: 2x as fast as gum gum pistol
+
+Amount of fists thrown: 10
+
+**Gear second gattling:**
+
+Description: The user stretches his arm and punches his enemy a bunch of times to create a gattling type technique, he does this in gear second with greater speed.
+
+Damage: 50% of willpower damage per fist
+
+Stamina: Equal to willpower damage
+
+Range: 25 blocks per fist
+
+Speed: 2x as fast as gum gum pistol
+
+Cooldown: 10 Seconds
+
+Amount of fists thrown: 10
+
+**Elepant gattling:**
+
+Description: The user inflates his fists and creates a huge explosive gattling technique with these.
+
+Damage: Equal to willpower damage per fist
+
+Stamina: Equal to 200% of willpower damage
+
+Range: 20 blocks per fist
+
+Cooldown: 10 Seconds
+
+Amount of fists thrown: 6
 
 ### Gear switching
