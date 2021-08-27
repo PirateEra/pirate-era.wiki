@@ -61,6 +61,10 @@ Paramecia
 
 [Doku Doku no Mi](https://github.com/PirateEra/pirate-era/wiki/Doku-Doku-no-Mi)
 
+[Mochi Mochi no Mi](https://github.com/PirateEra/pirate-era/wiki/Mochi-Mochi-no-Mi)
+
+[Gura Gura no Mi](https://github.com/PirateEra/pirate-era/wiki/Gura-Gura-no-Mi)
+
 Logia
 
 Zoan
