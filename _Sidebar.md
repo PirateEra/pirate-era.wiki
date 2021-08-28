@@ -71,6 +71,8 @@ Logia
 
 [Mera Mera no Mi](https://github.com/PirateEra/pirate-era/wiki/Mera-Mera-no-Mi)
 
+[Hie Hie no Mi](https://github.com/PirateEra/pirate-era/wiki/Hie-Hie-no-Mi)
+
 Zoan
 
 ## Bosses
