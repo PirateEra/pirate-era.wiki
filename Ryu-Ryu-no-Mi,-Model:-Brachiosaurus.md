@@ -1,0 +1,59 @@
+The Ryu Ryu no Mi, Model: Brachiosaurus (Dragon Dragon fruit, Model: Brachiosaurus) is one of the Devil Fruit classes you can choose in Pirate-Era.
+
+The 4 Ryu Ryu no Mi moves in order are:
+* Chomp
+* Brachio Bomber
+* Black Coffee
+* Zoan Mode
+
+**Chomp:**
+
+Description: The user bites the enemy.
+
+Damage: Equal to willpower damage
+
+Stamina: 50% of willpower damage
+
+Range: 2 blocks
+
+Cooldown: 2 Seconds
+
+**Brachio Bomber:**
+
+Description: The user dashes forward, headbutting anything in it's path and knocking them back.
+
+Damage: Equal to willpower damage
+
+Stamina: Equal to willpower damage
+
+Cooldown: 8 seconds
+
+**Black Coffee:**
+
+Description: The user fires a laser beam from their mouth.
+
+Damage: Equal to willpower damage
+
+Stamina: Equal to willpower damage
+
+Cooldown: 10 seconds
+
+### Zoan Mode
+
+Description: Turns the user into a Brachiosaurus.
+
+While in Zoan mode, you are unable to regenerate stamina.
+
+**Brachio Bomber:**
+
+Description: The user launches up and slams into the ground, throwing debris everywhere.
+
+Damage: Equal to willpower damage
+
+Stamina: Equal to willpower damage
+
+Cooldown: 8 seconds
+
+**Buffs:**
+* Strength Buff: 1.25x
+* Defence Buff: 1.25x
