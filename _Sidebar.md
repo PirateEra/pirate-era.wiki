@@ -73,6 +73,8 @@ Logia
 
 [Hie Hie no Mi](https://github.com/PirateEra/pirate-era/wiki/Hie-Hie-no-Mi)
 
+[Suna Suna no Mi](https://github.com/PirateEra/pirate-era/wiki/Suna-Suna-no-Mi_
+
 Zoan
 
 ## Bosses
