@@ -85,6 +85,8 @@ Logia
 
 [Gasu Gasu no Mi](https://github.com/PirateEra/pirate-era/wiki/Gasu-Gasu-no-Mi)
 
+[Yami Yami no Mi](https://github.com/PirateEra/pirate-era/wiki/Yami-Yami-no-Mi)
+
 Zoan
 
 ## Bosses
