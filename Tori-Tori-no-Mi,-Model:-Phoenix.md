@@ -42,6 +42,14 @@ Description: Turns the user into a blue flaming phoenix.
 
 While in Phoenix mode, you are unable to regenerate stamina.
 
+**Flight:**
+
+Description: Allows the user to fly in Phoenix mode.
+
+Stamina: 10 Stamina
+
+This skill replaces **Hoo-In** when in Phoenix mode.
+
 **Phoenix Fireballs:**
 
 Description: Fireballs shot from the users hand while in Phoenix Mode.
