@@ -20,7 +20,7 @@ Cooldown: 5 Seconds
 
 **Light speed:**
 
-Description: The user turns into light and dashes forward.
+Description: The user turns into light and dashes forward, will teleport to the location if close enough.
 
 Stamina: 15 stamina
 
