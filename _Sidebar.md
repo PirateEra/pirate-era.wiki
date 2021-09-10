@@ -75,6 +75,8 @@ Logia
 
 [Suna Suna no Mi](https://github.com/PirateEra/pirate-era/wiki/Suna-Suna-no-Mi)
 
+[Magu Magu no Mi](https://github.com/PirateEra/pirate-era/wiki/Magu-Magu-no-Mi)
+
 Zoan
 
 ## Bosses
