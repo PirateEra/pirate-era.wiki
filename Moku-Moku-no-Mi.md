@@ -1,0 +1,57 @@
+The Moku Moku no Mi (Smoke Smoke fruit) is one of the Devil Fruit classes you can choose in Pirate-Era.
+
+The 4 Moku Moku no Mi moves in order are:
+* White blow
+* White launcher
+* White snake
+* White out
+
+**White blow:**
+
+Description: The user shoots out a smoke fist, that hurts a target on impact.
+
+Damage: Equal to willpower damage
+
+Stamina: 50% of willpower damage
+
+Range: 25-30 blocks
+
+Cooldown: 2 Seconds
+
+**White launcher:**
+
+Description: The user turns into smoke and dashes forward, grabbing anything he passes by.
+
+Grab Duration: 2 seconds
+
+Stamina: 25% of willpower damage
+
+Cooldown: 6 seconds
+
+**White snake:**
+
+Description: The user shoots out a smoke fist, that hurts and grabs a target on impact.
+
+Damage: Equal to willpower damage
+
+Grab Duration: 3 seconds
+
+Range: 30 blocks
+
+Stamina: 50% of willpower damage
+
+Cooldown: 10 seconds
+
+**White out:**
+
+Description: The user grabs every target around him, placing them where the user is looking.
+
+Damage: Equal to willpower damage
+
+Grab Duration: 4 seconds
+
+Range: 25 blocks
+
+Stamina: N/A
+
+Cooldown: 15 seconds
