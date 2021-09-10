@@ -81,6 +81,8 @@ Logia
 
 [Moku Moku no Mi](https://github.com/PirateEra/pirate-era/wiki/Moku-Moku-no-Mi)
 
+[Goro Goro no Mi](https://github.com/PirateEra/pirate-era/wiki/Goro-Goro-no-Mi)
+
 Zoan
 
 ## Bosses
