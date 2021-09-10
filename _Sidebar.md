@@ -83,6 +83,8 @@ Logia
 
 [Goro Goro no Mi](https://github.com/PirateEra/pirate-era/wiki/Goro-Goro-no-Mi)
 
+[Gasu Gasu no Mi](https://github.com/PirateEra/pirate-era/wiki/Gasu-Gasu-no-Mi)
+
 Zoan
 
 ## Bosses
