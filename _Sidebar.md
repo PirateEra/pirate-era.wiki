@@ -79,6 +79,8 @@ Logia
 
 [Pika Pika no Mi](https://github.com/PirateEra/pirate-era/wiki/Pika-Pika-no-Mi)
 
+[Moku Moku no Mi](https://github.com/PirateEra/pirate-era/wiki/Moku-Moku-no-Mi)
+
 Zoan
 
 ## Bosses
