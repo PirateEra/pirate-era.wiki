@@ -77,6 +77,8 @@ Logia
 
 [Magu Magu no Mi](https://github.com/PirateEra/pirate-era/wiki/Magu-Magu-no-Mi)
 
+[Pika Pika no Mi](https://github.com/PirateEra/pirate-era/wiki/Pika-Pika-no-Mi)
+
 Zoan
 
 ## Bosses
