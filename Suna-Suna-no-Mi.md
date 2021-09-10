@@ -18,7 +18,7 @@ Range: 15 blocks
 
 Cooldown: 3 seconds
 
-**Sand movement**
+**Sand movement:**
 
 Description: The user turns into sand and dashes forward, damaging anything he passes by.
 
@@ -28,7 +28,7 @@ Stamina: 50% of willpower damage
 
 Cooldown: 6 seconds
 
-**Barjan**
+**Barjan:**
 
 Description: The user touches the opponent and drains their moisture from their body.
 
@@ -40,7 +40,7 @@ Range: 4 blocks around the user
 
 Cooldown: 10 Seconds
 
-**Sables**
+**Sables:**
 
 Description: The user shoots out a large sand tornado.
 
