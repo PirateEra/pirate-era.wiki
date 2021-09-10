@@ -1,0 +1,59 @@
+The Tori Tori no Mi, Model: Phoenix (Bird Bird fruit, Model: Phoenix) is one of the Devil Fruit classes you can choose in Pirate-Era.
+
+The 4 Tori Tori no Mi moves in order are:
+* Ongle
+* Hoo-in
+* Bluebird
+* Phoenix Mode
+
+**Ongle:**
+
+Description: The user transforms their leg into a Phoenix foot and dashes forward, kicking then slicing their enemies with phoenix talons.
+
+Damage: Equal to willpower damage per hit
+
+Stamina: 50% of willpower damage
+
+Cooldown: 2 Seconds
+
+**Hoo-in:**
+
+Description: The user transforms their legs and dives into their opponent.
+
+Damage: Equal to willpower damage per hit
+
+Stamina: Equal to willpower damage
+
+Cooldown: 6 Seconds
+
+**Bluebird:**
+
+Description: The user shoots a ball of flaming phoenix feathers, damaging their opponent.
+
+Damage: Equal to willpower damage per hit
+
+Stamina: Equal to willpower damage
+
+Cooldown: 10 Seconds
+
+### Phoenix Mode
+
+Description: Turns the user into a blue flaming phoenix.
+
+While in Phoenix mode, you are unable to regenerate stamina.
+
+**Phoenix Fireballs:**
+
+Description: Fireballs shot from the users hand while in Phoenix Mode.
+
+Damage: Equal to Strength damage
+
+Range: 20 blocks
+
+**Buffs:**
+
+* Regeneration: 25 HP for 25 Stamina
+
+
+
+
