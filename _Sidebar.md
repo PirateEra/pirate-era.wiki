@@ -91,6 +91,20 @@ Zoan
 
 [Tori Yori no Mi, Model: Phoenix](https://github.com/PirateEra/pirate-era/wiki/Tori-Tori-no-Mi,-Model:-Phoenix)
 
+[Uo Uo no Mi, Model: Seiryu]()
+
+[Ryu Ryu no Mi, Model: Brachiosaurus]()
+
+[Zou Zou no Mi, Model: Mammoth]()
+
+[Ryu Ryu no Mi, Model: Pteranodon]()
+
+[Neko Neko no Mi, Model: Leopard]()
+
+[Ryu Ryu no Mi, Model: Allosaurus]()
+
+[Ryu Ryu no Mi, Model: Spinosaurus]()
+
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
