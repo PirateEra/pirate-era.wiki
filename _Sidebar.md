@@ -89,6 +89,8 @@ Logia
 
 Zoan
 
+[Tori Yori no Mi, Model: Phoenix](https://github.com/PirateEra/pirate-era/wiki/Tori-Tori-no-Mi,-Model:-Phoenix)
+
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
