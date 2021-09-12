@@ -89,7 +89,7 @@ Logia
 
 Zoan
 
-[Tori Yori no Mi, Model: Phoenix](https://github.com/PirateEra/pirate-era/wiki/Tori-Tori-no-Mi,-Model:-Phoenix)
+[Tori Tori no Mi, Model: Phoenix](https://github.com/PirateEra/pirate-era/wiki/Tori-Tori-no-Mi,-Model:-Phoenix)
 
 [Uo Uo no Mi, Model: Seiryu]()
 
