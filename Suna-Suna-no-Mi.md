@@ -10,7 +10,7 @@ The 4 Suna Suna no Mi moves in order are:
 
 Description: The user shoots out a sand slice on the ground, that hurts and sucks the moisture out of the target.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (3 hits of 33.3%)
 
 Stamina: 50% of willpower damage
 
@@ -22,7 +22,7 @@ Cooldown: 3 seconds
 
 Description: The user turns into sand and dashes forward, damaging anything he passes by.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (in 4 hits dealing 25% damage each)
 
 Stamina: 50% of willpower damage
 
@@ -32,7 +32,7 @@ Cooldown: 6 seconds
 
 Description: The user touches the opponent and drains their moisture from their body.
 
-Damage: Equal to willpower damage
+Damage: 200% of willpower damage (every 2.5 seconds it does 50% of willpower damage, aslong as it is not forcestopped)
 
 Stamina: Equal to willpower damage
 
@@ -40,12 +40,20 @@ Range: 4 blocks around the user
 
 Cooldown: 10 Seconds
 
+How to stop it:
+- The person who got his moisture drained, jumps into water
+- The move hurts the opponent 4 times in total
+
 **Sables:**
 
-Description: The user shoots out a large sand tornado.
+Description: The user shoots out a large sand tornado, to causes chaos where it lands.
 
-Damage: N/A
+Damage: Every 0.5 seconds when landed it hurts players in an area of 5 blocks for willpower damage (seperated in 3 hits).
+
+Range: 30 blocks for the throw, and 5 blocks from the center when landed.
 
 Stamina: 200% of willpower damage
+
+Tornado duration: 5 seconds
 
 Cooldown: 20 seconds
