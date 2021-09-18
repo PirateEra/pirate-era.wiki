@@ -8,7 +8,7 @@ The 4 Goro Goro no Mi moves in order are:
 
 **Volt Hino:**
 
-Description: The user shoots out an eagle, stunning and damage the target.
+Description: The user shoots out an electric bird, stunning and damage the target.
 
 Damage: Equal to willpower damage
 
@@ -16,7 +16,7 @@ Stun duration: 1 second
 
 Stamina: 50% of willpower damage
 
-Range: 35 blocks
+Range: 30 blocks
 
 Cooldown: 3 Seconds
 
@@ -24,13 +24,18 @@ Cooldown: 3 Seconds
 
 Description: The user turns into lightning and dashes forward, will teleport to the location if close enough.
 
+Teleport range: 30 blocks
+
 Stamina: 20 stamina
 
-Cooldown: 0.5 seconds
+Cooldown: 
+- 0.5 seconds out of combat and claims
+- 1 second inside of claims
+- 2 seconds when in combat
 
 **El Thor:**
 
-Description: The user sends out a large lightning beam to damage and stun their enemies.
+Description: The user sends out a large lightning beam to damage and stun their enemies (can also hit multiple times and explodes on impact).
 
 Damage: Equal to willpower damage.
 
@@ -38,7 +43,9 @@ Stun duration: 1 second
 
 Stamina: Equal to willpower damage
 
-Range: 45 blocks
+Range: 40 blocks
+
+Explosion range: 7 blocks from the center
 
 Cooldown: 10 Seconds
 
@@ -48,10 +55,10 @@ Description: The user throws a large ball of lightning towards the ground, damag
 
 Damage: 200% of willpower damage.
 
-Stun duration: 3.5 second
+Stun duration: 3 seconds
 
 Stamina: 200% of willpower damage
 
-Range: 15 blocks around the user
+Range: 15 blocks around the center of impact
 
 Cooldown: 25 Seconds
