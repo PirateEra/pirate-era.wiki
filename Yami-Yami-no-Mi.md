@@ -6,9 +6,9 @@ The 4 Yami Yami no Mi moves in order are:
 * Liberation
 * Black hole
 
-**Kurozuz:**
+**Kurouzu:**
 
-Description: The user pulls in target, grabbing them and silencing their devil fruit abilities then throwing them at the end of the attack.
+Description: The user pulls in target, grabbing them and **silencing their devil fruit abilities** then throwing them at the end of the attack.
 
 Damage: Equal to willpower damage
 
@@ -16,13 +16,17 @@ Grab duration: 2 second
 
 Stamina: 50% of willpower damage
 
-Range: 15 blocks
+Grab pull range: 15 blocks
 
 Cooldown: 8 Seconds
 
 **Liberation Beam:**
 
 Description: The user shoots out destroyed remains of what his Black hole has sucked up in a beam.
+
+Liberation points needed to fire: 1
+
+Amount of blocks shot: 5
 
 Damage: 50% of willpower damage per block
 
@@ -36,6 +40,8 @@ Cooldown: 1 Seconds
 
 Description: The user shoots out destroyed remains of what his Black hole has sucked up.
 
+Liberation points needed to fire: 3
+
 Damage: 50% of willpower damage per block
 
 Stamina: 50% of willpower damage
@@ -46,15 +52,19 @@ Cooldown: 10 Seconds
 
 **Black Hole:**
 
-Description: The user sucks up blocks around themselves, gaining Liberation points and silencing people nearby.
+Description: The user sucks up blocks around themselves, gaining Liberation points and silencing/slowing nearby people.
 
-Stamina: 20% of willpower damage per tick of Black Hole
+Notice: Black hole only silences and slows people that are on the floor
 
-Range: 8 blocks
+Stamina: 25% of willpower damage per second
+
+Range: 10 blocks
 
 ### Liberation Points
 
 Liberation points are points needed to cast Liberation moves.
+
+To gain liberation points, you use black hole (crouch move).
 
 The points needed for each move are:
 * Liberation Beam: 1 Liberation point
