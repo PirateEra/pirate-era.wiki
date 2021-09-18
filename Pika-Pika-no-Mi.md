@@ -22,9 +22,14 @@ Cooldown: 5 Seconds
 
 Description: The user turns into light and dashes forward, will teleport to the location if close enough.
 
+Teleport range: 30 blocks
+
 Stamina: 15 stamina
 
-Cooldown: 0.5 seconds
+Cooldown: 
+- 0.5 seconds out of combat and claims
+- 1 second inside of claims
+- 2 seconds when in combat
 
 **Amaterasu:**
 
@@ -32,11 +37,11 @@ Description: The user shoots out a flash of light, that bounces from enemy to en
 
 Damage: Equal to willpower damage per user hit
 
-Max targets: 10
+Max targets: 10 ( it can NOT hit the same target twice)
 
 Stamina: Equal to willpower damage
 
-Range: 20 blocks
+Range: 20 blocks (everytime it hits someone, it goes 20 blocks from that position)
 
 Cooldown: 8 Seconds
 
@@ -46,6 +51,8 @@ Description: The user jumps into the air and sprays a torrent of light particles
 
 Damage: Equal to willpower damage for each wave of particles.
 
-Stamina: 200% of willpower damage for each charge
+Stamina: 200% of willpower damage
+
+Light particles shot: The user shoots a total of 25 times, and everytime he shoots it shoots out 5 different particles. (total 125)
 
 Cooldown: 20 Seconds
