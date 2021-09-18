@@ -14,13 +14,15 @@ Damage: Equal to willpower damage
 
 Stamina: 50% of willpower damage
 
-Range: 25-30 blocks
+Range: 25 blocks
 
 Cooldown: 2 Seconds
 
 **White launcher:**
 
-Description: The user turns into smoke and dashes forward, grabbing anything he passes by.
+Description: The user turns into smoke and dashes forward, grabbing and damaging anyone he passes by.
+
+Damage: Equal to willpower damage
 
 Grab Duration: 2 seconds
 
@@ -38,13 +40,13 @@ Grab Duration: 3 seconds
 
 Range: 30 blocks
 
-Stamina: 50% of willpower damage
+Stamina: Equal to willpower damage
 
 Cooldown: 10 seconds
 
 **White out:**
 
-Description: The user grabs every target around him, placing them where the user is looking.
+Description: The user grabs and damages every target around him, placing them where the user is looking.
 
 Damage: Equal to willpower damage
 
@@ -52,6 +54,6 @@ Grab Duration: 4 seconds
 
 Range: 25 blocks
 
-Stamina: N/A
+Stamina: Equal to 200% of willpower damage
 
 Cooldown: 15 seconds
