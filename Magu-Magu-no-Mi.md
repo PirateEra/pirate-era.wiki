@@ -22,32 +22,41 @@ Cooldown: 0.5 Seconds
 
 Description: The user turns into magma and dashes forward, damaging anything he passes by.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (in a form of 3 seperate hits)
 
 Stamina: 50% of willpower damage
 
-Cooldown: 7 seconds
+Cooldown: 6 seconds
 
 **Dai funka:**
 
-Description: The user sends out a large magma beam to damage his enemies, leaving magma on the floor.
+Description: The user sends out a large magma fist to damage his enemies, leaving magma on the floor.
 
-Damage: Equal to willpower damage. It also damages after being fired if the target continues to stand in it
+Damage: Equal to willpower damage. It also damages after being fired if the target continues to stand in it (so it has the potential to deal multiple hits)
+
+Lava blocks damage: 25
 
 Stamina: Equal to willpower damage
 
-Range: 35 blocks
+Range: 30 blocks
 
 Cooldown: 8 Seconds
 
 **Ryusei Kazan:**
 
-Description: The user rains down large magma fists from the sky to the ground.
+Description: The user rains down large magma fists from the sky to the ground that explode on ground impact.
 
-Damage: N/A.
+Damage: 
+- Willpower damage on impact
+- Willpower damage for each flying block that hits
+- 25 damage for the magma floor blocks when enemies stand on them
+
+Impact range: 5 blocks from the center
+
+Amount of fists spawned: 10
 
 Stamina: 200% of willpower damage
 
-Range: 25 blocks
+Range: 15 blocks from the center
 
 Cooldown: 25 Seconds
