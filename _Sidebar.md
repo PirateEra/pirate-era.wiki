@@ -6,10 +6,10 @@
 ### [The Pirate-Era Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ### [How to travel](https://github.com/PirateEra/pirate-era/wiki/Travelling)
 ### [How to gain in game money](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-money-(in-game-balance))
+### [How to obtain Devil Fruits](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ## Classes
 ### [Class System](https://github.com/PirateEra/pirate-era/wiki/Classes)
 ### [How to use skills](https://github.com/PirateEra/pirate-era/wiki/How-to-use-skills)
-### [How to obtain Devil Fruits](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### Class Explanations
 [Blackleg Style](https://github.com/PirateEra/pirate-era/wiki/Black-leg-style)
 
