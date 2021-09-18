@@ -8,6 +8,8 @@ In Pirate-Era you can eat multiple devil fruits, but you cannot use them at the 
 ## How to obtain them
 Devil fruits can be obtained with the following ways:
 - Find one in the conquering world during a spawn event
-- Buy one at a auction event
-- Buy one from the black market NPC
+- Buy one at a auction event (Prices vary from 500 000 to 2 500 000)
+- Buy one from the black market NPC (Prices vary from 500 000 to 2 500 000)
+- Open a PEpass treasure chest
+- Open a 30 day login treasure  chest
 - Open a Devil fruit treasure chest, available in the /PEcurrencyshop
