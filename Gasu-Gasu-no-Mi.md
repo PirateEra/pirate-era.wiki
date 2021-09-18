@@ -14,7 +14,7 @@ Damage: Equal to willpower damage
 
 Stamina: 50% of willpower damage
 
-Range: 5 blocks
+Range: 5 blocks around the user
 
 Cooldown: 3 Seconds
 
@@ -22,7 +22,9 @@ Cooldown: 3 Seconds
 
 Description: The user turns into gas, allowing them to fly.
 
-Stamina: Equal to willpower damage
+Flight duration: 5 seconds
+
+Stamina: 100 stamina upon use
 
 Cooldown: 6 Seconds
 
@@ -34,20 +36,25 @@ Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Range: 45 blocks
+Range: 40 blocks
+
+Explosion range: 6 blocks from the center of impact
 
 Cooldown: 6 Seconds
 
 **Shinokuni:**
 
-* Gives the user Speed 3
-* Gives the user 1.25x damage buff
-
 Description: The user increases size with gas, gaining strength and damaging enemies around.
 
-Damage: 125% of willpower damage per tick of Shinokuni
+Damage: Equal to willpower damage (Every second) (keep in mind the user has a 1.25x buff so it's technically 125% damage)
 
 Stamina: 200% to willpower damage
+
+Duration: 10 seconds
+
+Buffs:
+* Gives the user Speed 3
+* Gives the user 1.25x damage buff
 
 Range: 5 blocks
 
