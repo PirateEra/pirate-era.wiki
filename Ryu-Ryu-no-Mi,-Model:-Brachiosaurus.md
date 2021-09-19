@@ -10,7 +10,7 @@ The 4 Ryu Ryu no Mi moves in order are:
 
 Description: The user bites the enemy.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (in 3 hits, each hit dealing 1/3 of willpower damage)
 
 Stamina: 50% of willpower damage
 
@@ -24,6 +24,8 @@ Description: The user dashes forward, headbutting anything in it's path and knoc
 
 Damage: Equal to willpower damage
 
+Debuffs: Target gets slow 2 for 3 seconds upon getting hti
+
 Stamina: Equal to willpower damage
 
 Cooldown: 8 seconds
@@ -32,7 +34,11 @@ Cooldown: 8 seconds
 
 Description: The user fires a laser beam from their mouth.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (has the potential to hit multiple times)
+
+Range: 
+- 20 blocks when not in zoan mode
+- 40 blocks when in zoan mode
 
 Stamina: Equal to willpower damage
 
@@ -48,7 +54,7 @@ While in Zoan mode, you are unable to regenerate stamina.
 
 Description: The user launches up and slams into the ground, throwing debris everywhere.
 
-Damage: Equal to willpower damage
+Damage: Equal to willpower damage (for every block that flies upon impact)
 
 Stamina: Equal to willpower damage
 
