@@ -52,7 +52,7 @@ While in Zoan mode, you are unable to regenerate stamina.
 
 **Diez zapper:**
 
-Description: The user shoots a big X shaped slice, that damages an enemy on impact, it also explodes because of zoan mode.
+Description: The user jumps into the air and shoots a big X shaped slice, that damages an enemy on impact, it also explodes because of zoan mode.
 
 Damage: Equal to willpower damage
 
