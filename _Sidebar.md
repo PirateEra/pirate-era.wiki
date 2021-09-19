@@ -98,7 +98,7 @@ Zoan
 
 [Zou Zou no Mi, Model: Mammoth](https://github.com/PirateEra/pirate-era/wiki/Zou-zou-no-Mi,-Model:-Mammoth)
 
-[Ryu Ryu no Mi, Model: Pteranodon]()
+[Ryu Ryu no Mi, Model: Pteranodon](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Pteranodon)
 
 [Neko Neko no Mi, Model: Leopard]()
 
