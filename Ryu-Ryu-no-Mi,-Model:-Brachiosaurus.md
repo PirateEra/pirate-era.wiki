@@ -60,6 +60,12 @@ Stamina: Equal to willpower damage
 
 Cooldown: 8 seconds
 
+**Brachio stomps:**
+
+Description: The users fists now push enemies away upon impact
+
+Damage: Equal to Strength damage
+
 **Buffs:**
 * Strength Buff: 1.25x
 * Defence Buff: 1.25x
