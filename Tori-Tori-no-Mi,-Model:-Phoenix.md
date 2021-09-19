@@ -62,9 +62,7 @@ Damage: Equal to Strength damage
 
 Range: 20 blocks
 
-**Buffs:**
-
-* Regeneration:
+### Phoenix regeneration
 - You regenerate everytime you have less than maximum health. the interval of regenerating is 1 second
 - The regeneration amount is based on your maximum hp, you regenerate 1/20th of your max hp every 1 second
 - The stamina take is based on your max stamina, it takes 1/40th of your max stamina every second
