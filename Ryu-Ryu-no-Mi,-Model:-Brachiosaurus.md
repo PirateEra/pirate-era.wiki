@@ -24,7 +24,7 @@ Description: The user dashes forward, headbutting anything in it's path and knoc
 
 Damage: Equal to willpower damage
 
-Debuffs: Target gets slow 2 for 3 seconds upon getting hti
+Debuffs: Target gets slow 2 for 3 seconds upon getting hit
 
 Stamina: Equal to willpower damage
 
