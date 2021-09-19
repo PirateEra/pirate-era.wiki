@@ -96,7 +96,7 @@ Zoan
 
 [Ryu Ryu no Mi, Model: Brachiosaurus](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Brachiosaurus)
 
-[Zou Zou no Mi, Model: Mammoth]()
+[Zou Zou no Mi, Model: Mammoth](https://github.com/PirateEra/pirate-era/wiki/Zou-zou-no-Mi,-Model:-Mammoth)
 
 [Ryu Ryu no Mi, Model: Pteranodon]()
 
