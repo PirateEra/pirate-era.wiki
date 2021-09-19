@@ -46,7 +46,7 @@ Cooldown: 10 seconds
 
 ### Zoan Mode
 
-Description: Turns the user into a Brachiosaurus.
+Description: Turns the user into a Allosaurus.
 
 While in Zoan mode, you are unable to regenerate stamina.
 
