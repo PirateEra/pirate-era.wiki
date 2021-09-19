@@ -64,5 +64,11 @@ Stamina: Equal to willpower damage
 
 Cooldown: 8 seconds
 
+**Mammoth stomps:**
+
+Description: The users fists now push enemies away upon impact
+
+Damage: Equal to Strength damage
+
 **Buffs:**
 * Defence Buff: 1.5x
