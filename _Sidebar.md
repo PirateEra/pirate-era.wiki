@@ -102,9 +102,9 @@ Zoan
 
 [Neko Neko no Mi, Model: Leopard]()
 
-[Ryu Ryu no Mi, Model: Allosaurus]()
+[Ryu Ryu no Mi, Model: Allosaurus](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Allosaurus)
 
-[Ryu Ryu no Mi, Model: Spinosaurus]()
+[Ryu Ryu no Mi, Model: Spinosaurus](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Spinosaurus)
 
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
