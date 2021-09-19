@@ -20,25 +20,25 @@ Cooldown: 2 Seconds
 
 **Diez zapper:**
 
-Description: The user dashes forward, headbutting anything in it's path and knocking them back.
+Description: The user shoots a big X shaped slice, that damages an enemy on impact
 
 Damage: Equal to willpower damage
 
-Debuffs: Target gets slow 2 for 3 seconds upon getting hti
+Range: 30 blocks
 
 Stamina: Equal to willpower damage
 
-Cooldown: 8 seconds
+Cooldown: 6 seconds
 
-**Black Coffee:**
+**Diez hurricane:**
 
-Description: The user fires a laser beam from their mouth.
+Description: The user creates a tornado that sucks people in and throws them out again.
 
-Damage: Equal to willpower damage (has the potential to hit multiple times)
+Damage: Equal to willpower damage
 
-Range: 
-- 20 blocks when not in zoan mode
-- 40 blocks when in zoan mode
+Tornado duration: 7.5 seconds
+
+Range: 10 blocks (range of sucking players in)
 
 Stamina: Equal to willpower damage
 
@@ -50,22 +50,26 @@ Description: Turns the user into a Brachiosaurus.
 
 While in Zoan mode, you are unable to regenerate stamina.
 
-**Brachio Bomber:**
+**Diez zapper:**
 
-Description: The user launches up and slams into the ground, throwing debris everywhere.
+Description: The user shoots a big X shaped slice, that damages an enemy on impact, it also explodes because of zoan mode.
 
-Damage: Equal to willpower damage (for every block that flies upon impact)
+Damage: Equal to willpower damage
+
+Range: 50 blocks
+
+Explosion range: 6 blocks
 
 Stamina: Equal to willpower damage
 
-Cooldown: 8 seconds
+Cooldown: 6 seconds
 
-**Brachio stomps:**
+**Claw strike:**
 
-Description: The users fists now push enemies away upon impact
+Description: The users now shoots out claw projectiles when punching the air.
 
 Damage: Equal to Strength damage
 
 **Buffs:**
 * Strength Buff: 1.25x
-* Defence Buff: 1.25x
+* Speed 2
