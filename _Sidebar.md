@@ -100,7 +100,7 @@ Zoan
 
 [Ryu Ryu no Mi, Model: Pteranodon](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Pteranodon)
 
-[Neko Neko no Mi, Model: Leopard]()
+[Neko Neko no Mi, Model: Leopard](https://github.com/PirateEra/pirate-era/wiki/Neko-Neko-no-Mi,-Model:-Leopard)
 
 [Ryu Ryu no Mi, Model: Allosaurus](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Allosaurus)
 
