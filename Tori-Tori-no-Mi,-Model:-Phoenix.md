@@ -2,7 +2,7 @@ The Tori Tori no Mi, Model: Phoenix (Bird Bird fruit, Model: Phoenix) is one of 
 
 The 4 Tori Tori no Mi moves in order are:
 * Ongle
-* Hoo-in
+* Hoo-in/Flight
 * Bluebird
 * Phoenix Mode
 
@@ -32,6 +32,10 @@ Description: The user shoots a ball of flaming phoenix feathers, damaging their 
 
 Damage: Equal to willpower damage per hit
 
+Range: 40 blocks
+
+Explosion range: 5 blocks from the center of impact
+
 Stamina: Equal to willpower damage
 
 Cooldown: 10 Seconds
@@ -60,7 +64,12 @@ Range: 20 blocks
 
 **Buffs:**
 
-* Regeneration: 25 HP for 25 Stamina
+* Regeneration:
+- You regenerate everytime you have less than maximum health. the interval of regenerating is 1 second
+- The regeneration amount is based on your maximum hp, you regenerate 1/20th of your max hp every 1 second
+- The stamina take is based on your max stamina, it takes 1/40th of your max stamina every second
+
+This means you can fully regenerate your hp twice, if you do not spend any extra stamina on moves whilst in phoenix mode
 
 
 
