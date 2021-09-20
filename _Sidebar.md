@@ -111,5 +111,6 @@ Zoan
 ## Events
 ### [Tournaments](https://github.com/PirateEra/pirate-era/wiki/Tournaments)
 ### [Auction](https://github.com/PirateEra/pirate-era/wiki/Auction)
+### [Auction](https://github.com/PirateEra/pirate-era/wiki/Black-market)
 
 ## Conquerworld
