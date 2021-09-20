@@ -109,7 +109,7 @@ Zoan
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
-
+### [Tournaments](https://github.com/PirateEra/pirate-era/wiki/Tournaments)
 ### [Auction](https://github.com/PirateEra/pirate-era/wiki/Auction)
 
 ## Conquerworld
