@@ -1,71 +1,92 @@
 Uo Uo no Mi, Model: Seiryu (Fish Fish fruit, Model: Seiryu) is one of the Devil Fruit classes you can choose in Pirate-Era.
 
 The 4 Uo Uo no Mi moves in order are:
-* Chomp
-* Brachio Bomber
-* Black Coffee
+* Blast breath
+* Demolishing winds
+* Dragon Twister
 * Zoan Mode
 
-**Chomp:**
+**Blast breath:**
 
-Description: The user bites the enemy.
-
-Damage: Equal to willpower damage (in 3 hits, each hit dealing 1/3 of willpower damage)
-
-Stamina: 50% of willpower damage
-
-Range: 2 blocks
-
-Cooldown: 2 Seconds
-
-**Brachio Bomber:**
-
-Description: The user dashes forward, headbutting anything in it's path and knocking them back.
+Description: The user shoots out a big balled projectile that explodes on impact burning and damaging its enemies.
 
 Damage: Equal to willpower damage
 
-Debuffs: Target gets slow 2 for 3 seconds upon getting hit
+Burn duration: 2 seconds
+
+Stamina: 50% of willpower damage
+
+Range: 30 blocks
+
+projectiles shot:
+- 1 out of zoan mode
+- 3 when in zoan mode
+
+Cooldown: 
+- 3 Seconds out of zoan mode
+- 6 seconds when in zoan mode
+
+**Demolishing winds:**
+
+Description: The user swirls the air to create wind slashes that hurt anything they pass.
+
+Damage: Equal to willpower damage (in 3 seperate hits that each deal 1/3 of willpower damage)
 
 Stamina: Equal to willpower damage
 
-Cooldown: 8 seconds
+Range: 30 blocks
 
-**Black Coffee:**
+Amount of wind slashes:
+- 1 out of zoan mode
+- 3 when in zoan mode
 
-Description: The user fires a laser beam from their mouth.
+Cooldown: 
+- 6 Seconds out of zoan mode
+- 10 seconds when in zoan mode
+
+**Dragon Twister:**
+
+Description: The user spins their tail to create a tornado that damages and burns enemies
 
 Damage: Equal to willpower damage (has the potential to hit multiple times)
 
-Range: 
-- 20 blocks when not in zoan mode
-- 40 blocks when in zoan mode
+Burn Duration: 2 seconds
 
 Stamina: Equal to willpower damage
 
-Cooldown: 10 seconds
+Tornado range: 5 blocks from the center of the tornado
+
+Tornado duration: 5 seconds
+
+Amount of tornado's:
+- 1 out of zoan mode
+- 4 when in zoan mode
+
+Cooldown: 
+- 10 Seconds out of zoan mode
+- 15 seconds when in zoan mode
 
 ### Zoan Mode
 
-Description: Turns the user into a Brachiosaurus.
+Description: Turns the user into a Azure dragon.
 
 While in Zoan mode, you are unable to regenerate stamina.
 
-**Brachio Bomber:**
+**Dragon flight:**
 
-Description: The user launches up and slams into the ground, throwing debris everywhere.
+Description: The user uses their dragon powers to set flight
 
-Damage: Equal to willpower damage (for every block that flies upon impact)
+Usage: Simply double tap space to toggle flight.
 
-Stamina: Equal to willpower damage
+Stamina: Every single of flight, it drains 1/60th of the users maximum stamina (this means you can fly for 60 seconds, when not using any moves)
 
-Cooldown: 8 seconds
+Fire push:
 
-**Brachio stomps:**
-
-Description: The users fists now push enemies away upon impact
+Description: Wind with fire shoots from the users fists, when inside of zoan mode
 
 Damage: Equal to Strength damage
 
+Range: 4 blocks
+
 **Buffs:**
-* Strength Buff: 1.25x
-* Defence Buff: 1.25x
+* Strength Buff: 1.5x
