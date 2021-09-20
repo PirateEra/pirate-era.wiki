@@ -92,7 +92,7 @@ Zoan
 
 [Tori Tori no Mi, Model: Phoenix](https://github.com/PirateEra/pirate-era/wiki/Tori-Tori-no-Mi,-Model:-Phoenix)
 
-[Uo Uo no Mi, Model: Seiryu]()
+[Uo Uo no Mi, Model: Seiryu](https://github.com/PirateEra/pirate-era/wiki/Uo-Uo-no-Mi-Model:-Seiryu)
 
 [Ryu Ryu no Mi, Model: Brachiosaurus](https://github.com/PirateEra/pirate-era/wiki/Ryu-Ryu-no-Mi,-Model:-Brachiosaurus)
 
