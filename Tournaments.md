@@ -1,8 +1,24 @@
-Tournaments are an event in Pirate Era which allows players to brawl it out in a 1v1 type fighting
+Tournaments are an event in Pirate Era which allows players to brawl it out in a 1v1 type fighting.
 
-Auctions are held in the Auction house in Saboady.
+The tournaments are held at the Colosseum in Dressrosa.
+
+## How to Signup
+
+An announcement in chat will indicate if Tournament signups are opened.
+
+Tournament signup cost is 10,000
+
+To signup to the tournament:
+* Right click Rebecca at the Colosseum entrance.
+* Click the message in the chat to confirm the sign up.
+
+The signup time limit is 15 minutes.
 
 ## How it works
+
+
+
+fights and winners are only mentioned to people in the colosseum
 
 Tournaments on Pirate-Era
 
