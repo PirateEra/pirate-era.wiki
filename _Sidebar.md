@@ -111,8 +111,8 @@ Zoan
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
-### [Black market](https://github.com/PirateEra/pirate-era/wiki/Black-market)
-### [Devil fruit event](https://github.com/PirateEra/pirate-era/wiki/dfevent)
+### [Black Market](https://github.com/PirateEra/pirate-era/wiki/Black-market)
+### [Devil Fruit Event](https://github.com/PirateEra/pirate-era/wiki/dfevent)
 ### [Tournaments](https://github.com/PirateEra/pirate-era/wiki/Tournaments)
 
 ## Conquerworld
