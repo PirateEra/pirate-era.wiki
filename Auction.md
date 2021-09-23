@@ -16,7 +16,7 @@ Auctions will sell 10 items:
 * 1 Rare weapon
 * 1 Devil Fruit
 
-Auctions can be spawned in by either purchasing an Auction event token or "through a schedule"
+Auctions can be spawned in by either purchasing an Auction event token or through the schedule
 
 ## Items
 
