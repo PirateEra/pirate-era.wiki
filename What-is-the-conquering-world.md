@@ -13,7 +13,7 @@ This is an ordered list of those milestones
 - Build a factory, and create a passive income
 - Create raid items and raid others
 
-Link to the map:
+Link to the dynamic map:
 http://51.195.188.31:8123
 
 The rest of the wiki page, gives more detailed information about different sections within the conqueringworld.
