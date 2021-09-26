@@ -13,6 +13,6 @@ This is an ordered list of those milestones
 - Build a factory, and create a passive income
 - Create raid items and raid others
 
-The rest of the wiki page, gives more detailed information about differenct sections within the conqueringworld.
+The rest of the wiki page, gives more detailed information about different sections within the conqueringworld.
 
 
