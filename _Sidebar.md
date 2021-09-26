@@ -116,4 +116,4 @@ Zoan
 ### [Tournaments](https://github.com/PirateEra/pirate-era/wiki/Tournaments)
 
 ## Conquerworld
-### [What is the conquering world](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
+### [What is the conquering world?](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
