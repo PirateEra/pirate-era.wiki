@@ -10,9 +10,10 @@ To bid, type the amount you want to bid when the item comes up.
 
 Other players are able to bid on the same item, the bidding ends when no other players can bid more on an item.
 
-Auctions will sell 10 items:
+Auctions will sell 12items:
 * 4 Weak workers
 * 4 Normal/Strong workers
+* 2 High tier workers
 * 1 Rare weapon
 * 1 Devil Fruit
 
@@ -40,17 +41,19 @@ Normal coal worker: 40,000
 
 Normal iron worker: 40,000
 
-Normal gold worker: 50,000
-
-Normal oil worker: 50,000
-
-Normal sulfur worker: 50,000
-
 Strong coal worker: 75,000
 
 Strong stone worker: 75,000
 
 Strong wood worker: 75,000
+
+### High Tier workers:
+
+Normal gold worker: 75,000
+
+Normal oil worker: 75,000
+
+Normal sulfur worker: 75,000
 
 ### High Tier Items:
 
