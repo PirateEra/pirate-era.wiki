@@ -1,0 +1,1 @@
+The Devil fruit spawn event happens 
