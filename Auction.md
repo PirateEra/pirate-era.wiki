@@ -78,8 +78,6 @@ Kage Kage no mi: 500,000
 
 Nikyu Nikyu no mi: 500,000
 
-Mera Mera no mi: 500,000
-
 Hie Hie no mi: 500,000
 
 Suna Suna no mi: 500,000
@@ -87,6 +85,8 @@ Suna Suna no mi: 500,000
 Moku Moku no mi: 500,000
 
 Gasu Gasu no mi: 500,000
+
+Mera Mera no mi: 750,000
 
 Doku Doku no mi: 750,000
 
