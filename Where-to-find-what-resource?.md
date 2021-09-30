@@ -1,5 +1,8 @@
 The conqueringworld has multiple resources, you need these resources to progress in the  game.
 
+Here is a labeled map that shows where you can find what.
+
+
 Here is a list of all main farmable resources. It also mentions, the tool/workbench you need. Or the region you find the mob in.
 
 **Axe Resources**
