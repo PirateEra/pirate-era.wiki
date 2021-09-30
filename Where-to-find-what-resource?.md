@@ -5,25 +5,25 @@ Here is a map with the biomes labeled
 
 
 Here is a list of all main farmable resources. It also mentions, the tool/workbench you need. Or the region you find the mob in.
-- Beaches
+- ### Beaches
    - turtleshell (**Turtles**)
-- Plains
+- ### Plains
    - rabbitskin (**Rabbit**)
    - rabbitmeat (**Rabbit**)
    - feathers (**Chicken**)
    - chickenmeat (**Chickens**)
    - wool (**Sheep**)
    - mutton (**Sheep**)
-- Ocean
+- ### Ocean
    - shark teeth (**Shark**)
-- Forest
+- ### Forest
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
    - iron ore (Farmable with any type of **pickaxe**)
    - boar tusk (**Boar**)
    - boar meat (**Boar**)
-- Savanna
+- ### Savanna
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
@@ -33,7 +33,7 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - giraffe hide (**Giraffe**)
    - lion hide (**Lion**)
    - lion meat (**Lion**)
-- Jungle
+- ### Jungle
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
@@ -41,33 +41,33 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - Unrefined gold (Farmable with iron/steel **pickaxe**)
    - monkey fangs (**Monkey**)
    - gorrila fur (**Gorilla**)
-- Snow
+- ### Snow
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
    - iron ore (Farmable with any type of **pickaxe**)
    - polar bear hide (**Polar bear**)
    - wolf fangs (**Wolf**)
-- Desert
+- ### Desert
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
    - iron ore (Farmable with any type of **pickaxe**)
    - sulfur (Farmable with iron/steel **pickaxe**)
    - coyote hide (**Coyote**)
-- Swamp
+- ### Swamp
    - woodenlog (Farmable with fist or any type of **axe**)
    - Oil (Farmable with iron/steel **pickaxe**)
    - alligator skin (**Alligator**)
-- Rocky
+- ### Rocky
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
    - iron ore (Farmable with any type of **pickaxe**)
    - Unrefined gold (Farmable with iron/steel **pickaxe**)
 
-**Furnace/campfire resources**
+### **Furnace/campfire resources**
 - charcoal (**campfire/furnace**)
 - iron bar (**furnace**)
 - steelbar (**furnace**)
 
-**Bellows resources**
+### **Bellows resources**
 - steel compound (**Bellows/Advanced bellows**)
