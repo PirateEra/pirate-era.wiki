@@ -45,6 +45,7 @@ The prize for winning the tournament is:
 - The champion prefix next to your name, until someone else wins the tournament
 - a PEcurrency item worth 10k PEcurrency
 - 250 000 in game balance
+- An extra 250 million bounty
 
 
 
