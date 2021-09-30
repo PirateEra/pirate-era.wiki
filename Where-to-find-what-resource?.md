@@ -1,6 +1,7 @@
 The conqueringworld has multiple resources, you need these resources to progress in the  game.
 
-Here is a map with the islands/biomes labeled
+Here is a map with the biomes labeled
+![](https://i.postimg.cc/QMCTg1Q9/labeled-CWmap.png)
 
 
 Here is a list of all main farmable resources. It also mentions, the tool/workbench you need. Or the region you find the mob in.
