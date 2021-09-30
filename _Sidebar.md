@@ -112,7 +112,7 @@ Zoan
 ## Events
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
 ### [Black Market](https://github.com/PirateEra/pirate-era/wiki/Black-market)
-### [Devil Fruit Event](https://github.com/PirateEra/pirate-era/wiki/dfevent)
+### [Devil Fruit Event](https://github.com/PirateEra/pirate-era/wiki/Devil-fruit-spawn-event)
 ### [Tournaments](https://github.com/PirateEra/pirate-era/wiki/Tournaments)
 
 ## Conquerworld
