@@ -1,4 +1,5 @@
 # [Home](https://github.com/PirateEra/pirate-era/wiki)
+### [Rules](https://github.com/PirateEra/pirate-era/wiki/Rules)
 ### [How to enable the resource pack](https://github.com/PirateEra/pirate-era/wiki/How-to-enable-the-resource-pack)
 ### [Commands](https://github.com/PirateEra/pirate-era/wiki/Commands)
 ### [How to gain training-points](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-training-points)
