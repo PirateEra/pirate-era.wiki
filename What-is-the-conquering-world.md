@@ -1,5 +1,7 @@
 Pirate-Era has a "survival" world, this world is used by players to create bases which allow them to get a passive income. Bases can ofcourse be raided by other players, which makes the conqueringworld very fun and challenging.
 
+The gameplay of the conqueringworld, is based on games such as rust and ark survival evolved.
+
 ### What to do in the conquering world
 The conquering world has a few milestones that you need to surpass to make full use of it.
 This is an ordered list of those milestones
