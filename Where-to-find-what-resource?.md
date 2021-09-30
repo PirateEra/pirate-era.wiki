@@ -17,6 +17,7 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
 - Ocean
    - shark teeth (**Shark**)
 - Forest
+   - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
    - coal (Farmable with any type of **pickaxe**)
    - iron ore (Farmable with any type of **pickaxe**)
@@ -34,6 +35,10 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - lion meat (**Lion**)
 - Jungle
    - woodenlog (Farmable with fist or any type of **axe**)
+   - stone (Farmable with fist or any type of **pickaxe**)
+   - coal (Farmable with any type of **pickaxe**)
+   - iron ore (Farmable with any type of **pickaxe**)
+   - Unrefined gold (Farmable with iron/steel **pickaxe**)
    - monkey fangs (**Monkey**)
    - gorrila fur (**Gorilla**)
 - Snow
@@ -44,6 +49,9 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - polar bear hide (**Polar bear**)
    - wolf fangs (**Wolf**)
 - Desert
+   - stone (Farmable with fist or any type of **pickaxe**)
+   - coal (Farmable with any type of **pickaxe**)
+   - iron ore (Farmable with any type of **pickaxe**)
    - sulfur (Farmable with iron/steel **pickaxe**)
    - coyote hide (**Coyote**)
 - Swamp
