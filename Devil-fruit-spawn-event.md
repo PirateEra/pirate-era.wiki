@@ -2,6 +2,8 @@ Devil fruit spawn events, are events in Pirate-Era that spawn in any random devi
 
 The devil fruit can appear anywhere inside of the conqueringworld
 
+Once the fruit spawns, it will show an announcement in chat
+
 **The chest it spawns in, shoots out a red beam.**
 
 ## Spawning
