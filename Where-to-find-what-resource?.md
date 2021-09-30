@@ -22,7 +22,7 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
 - steelbar (**furnace**)
 
 **Bellows resources**
-- steel compound (**Bellows**)
+- steel compound (**Bellows/Advanced bellows**)
 
 **Mob drops**
 - Beaches
