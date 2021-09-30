@@ -41,7 +41,10 @@ It features deadly Fighter Fish which will attack anyone nearby.
  
 ![](https://i.gyazo.com/fcd5b4a20ababb456bbb661aea8b4338.png)
 
-The prize for winning the tournament is ....
+The prize for winning the tournament is:
+- The champion prefix next to your name, until someone else wins the tournament
+- a PEcurrency item worth 10k PEcurrency
+- 250 000 in game balance
 
 
 
