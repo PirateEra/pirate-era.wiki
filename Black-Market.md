@@ -131,8 +131,6 @@ Kage Kage no mi: 500,000
 
 Nikyu Nikyu no mi: 500,000
 
-Mera Mera no mi: 500,000
-
 Hie Hie no mi: 500,000
 
 Suna Suna no mi: 500,000
@@ -141,39 +139,41 @@ Moku Moku no mi: 500,000
 
 Gasu Gasu no mi: 500,000
 
+Mera Mera no mi: 750,000
+
 Doku Doku no mi: 750,000
-
-Mochi Mochi no mi: 750,000
-
-Magu Magu no mi: 750,000
-
-Goro Goro no mi: 750,000
 
 Ryu Ryu no mi, Model: Brachiosaurus: 750,000
 
 Zou Zou no mi, Model: Mammoth: 750,000
 
-Ryu Ryu no mi, Model: Pteranodon: 1,000,000
-
-Neko Neko no mi, Model: Leopard: 1,000,000
-
-Ryu Ryu no mi, Model: Allosaurus: 1,000,000
-
 Ryu Ryu no mi, Model: Spinosaurus: 1,000,000
 
-Ope Ope no mi: 1,500,000
+Goro Goro no mi: 1,000,000
 
-Gura Gura no mi: 1,500,000
+Mochi Mochi no mi: 1,000,000
 
-Gomu Gomu no mi: 1,500,000
+Magu Magu no mi: 1,000,000
 
-Pika Pika no mi: 1,500,000
+Ryu Ryu no mi, Model: Pteranodon: 1,500,000
 
-Yami Yami no mi: 1,500,000
+Ryu Ryu no mi, Model: Allosaurus: 1,500,000
 
-Tori Tori no mi, Model: Phoenix: 1,500,000
+Neko Neko no mi, Model: Leopard: 1,500,000
 
-Uo Uo no mi, Model: Seiryu: 1,500,000
+Ope Ope no mi: 2,000,000
+
+Pika Pika no mi: 2,000,000
+
+Tori Tori no mi, Model: Phoenix: 2,000,000
+
+Uo Uo no mi, Model: Seiryu: 2,000,000
+
+Gomu Gomu no mi: 2,000,000
+
+Gura Gura no mi: 2,500,000
+
+Yami Yami no mi: 2,500,000
 
 
 
