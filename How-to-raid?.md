@@ -39,4 +39,12 @@ Here is an example of the cannon inventory
 The arrow buttons at the left hand side can be used to aim the cannon. The middle buttons are to load gunpowder or unload the cannonball. At the right hand side you can press the X to pickup your cannon again.
 
 ### Bombs
+Bombs allow you to raid others aswell. They work kind of like grenades, except you don't throw them. You simply hold the bomb and right-click it.
 
+When you right-click a bomb it will spawn where you were standing, and blow up after a 5 seconds.
+
+There are 2 types of bombs:
+- Iron bombs
+- Steel bombs
+
+The difference between these is the damage. Iron bombs deal 25 damage to blocks and steel bombs deal 50 damage to blocks
