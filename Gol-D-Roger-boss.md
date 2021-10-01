@@ -7,6 +7,8 @@ You can fight him using the /PEboss command,
 ### Boss info
 
 Gol D Roger 3v1 info:
+- 25000 Health
+- 150 Damage
 
 
 ### Boss moves
