@@ -10,7 +10,7 @@ Whitebeard 3v1 info:
 
 
 ### Boss moves
-The Whitebeard boss uses 4 different moves:
+The Whitebeard boss uses 6 different moves:
 - Weapon throw
 - Strongest rampage
 - Kaishin
