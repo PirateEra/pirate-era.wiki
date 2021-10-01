@@ -2,6 +2,8 @@ Zoro is one of the /PEbosses
 
 You can fight him using the /PEboss command,
 
+![](https://i.postimg.cc/cH6Sd5hD/zoroboss.png)
+
 ### Boss info
 
 Zoro 1v1 info:
