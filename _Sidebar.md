@@ -124,3 +124,4 @@ Zoan
 ### [How to build/repair and upgrade?](https://github.com/PirateEra/pirate-era/wiki/How-to-build-repair-and-upgrade%3F)
 ### [How to raid?](https://github.com/PirateEra/pirate-era/wiki/How-to-raid%3F)
 ### [How to protect your base?](https://github.com/PirateEra/pirate-era/wiki/How-to-protect-your-base)
+### [How to make money in the CW](https://github.com/PirateEra/pirate-era/wiki/How-to-make-money-in-the-conquering-world)
