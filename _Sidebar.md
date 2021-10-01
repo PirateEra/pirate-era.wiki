@@ -118,6 +118,8 @@ Zoan
 
 [Mihawk boss](https://github.com/PirateEra/pirate-era/wiki/Mihawk-boss)
 
+[Gol D Roger boss](https://github.com/PirateEra/pirate-era/wiki/Gol-D-Roger-boss)
+
 ## Events
 ### [Event Schedule](https://github.com/PirateEra/pirate-era/wiki/Events-schedule)
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
