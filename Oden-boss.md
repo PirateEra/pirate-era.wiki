@@ -17,7 +17,7 @@ The Oden boss uses 4 different moves:
 - Paradise waterfall
 - Gun modoki
 - Gekishin
-- Rage mode (This happens when Whitebeard his hp goes below 25%)
+- Rage mode (This happens when Oden his hp goes below 25%)
 
 ### Boss drops
 
