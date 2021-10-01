@@ -4,7 +4,7 @@ Placing blocks is still the same. But you can not pick up your blocks as easily.
 To pick up your blocks you need a construction hammer, you can craft this item inside of the first level workbench.
 This construction hammer is the main tool to pickup blocks and upgrade/repair benches and blocks.
 
-### How to pickup blocks
+### How to pickup blocks?
 To pickup blocks you simply hold a construction hammer, and right click the block you want to pickup with it.
 Once you right click the block, you will get a little menu that looks like this,
 
@@ -16,7 +16,7 @@ Simply press that button, to pickup the block.
 
 **But please keep in mind that to pickup a block, is has to have full health.**
 
-### How to repair blocks
+### How to repair blocks?
 To repair blocks you have to also right-click them with the construction hammer. This time use the middle option in the menu,
 this option will allow you to repair your blocks when they are not at full health.
 
