@@ -7,6 +7,12 @@ These requirements are:
 - The claim can not include another persons claim
 - You can only have one claim, so when you claim again you have to include your old claim in the new one
 
+Here are some extra details on claiming:
+- The minimum claim size has to be of 32 blocks (outline)
+- A captain with no one in their crew can claim 128 blocks (outline)
+- For every crew member, you get an additional 16 blocks to claim (outline)
+- The maximum claim size is 80 blocks (diagonal)
+
 ### How to claim land
 To claim land you have to first create a claimflag to do so, use the **/PEcraft** command
 After making a claimflag, make sure to check if you meet the requirements to claim
