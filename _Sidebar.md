@@ -111,6 +111,7 @@ Zoan
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
 ## Events
+### [Event Schedule](https://github.com/PirateEra/pirate-era/wiki/Events-schedule)
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
 ### [Black Market](https://github.com/PirateEra/pirate-era/wiki/Black-market)
 ### [Devil Fruit Event](https://github.com/PirateEra/pirate-era/wiki/Devil-fruit-spawn-event)
