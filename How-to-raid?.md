@@ -63,3 +63,15 @@ To fire a handcannon you need the right equipment:
     - steel cannonball
 
 **Hand cannons also only have 10 uses.**
+
+### High tier boats
+In pirate-era some high tier boats also have the ability to shoot cannons.
+
+To shoot cannonballs whilst sailing simply hold a cannonball, and press either left click, right click or space.
+When you fire the cannons it will consume 5 gunpowder and the cannonball, if you do not own these, then it will not fire.
+
+The boats that fire cannonballs are:
+- Medium boat (left and right cannons)
+- Advanced boat (left, right and middle cannons)
+
+To create these boats use the shipyard bench
