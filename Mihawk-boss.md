@@ -7,8 +7,12 @@ You can fight him using the /PEboss command,
 ### Boss info
 
 Mihawk 1v1 info:
+- 7500 Health
+- 80 Damage
 
 Mihawk 3v1 info:
+- 20000 Health
+- 125 Damage
 
 
 ### Boss moves
