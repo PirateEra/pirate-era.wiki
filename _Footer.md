@@ -1,0 +1,1 @@
+https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world
