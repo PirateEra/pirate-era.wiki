@@ -122,3 +122,4 @@ Zoan
 ### [How to claim land?](https://github.com/PirateEra/pirate-era/wiki/How-to-claim-land)
 ### [How to craft?](https://github.com/PirateEra/pirate-era/wiki/How-to-craft%3F)
 ### [How to build/repair and upgrade?](https://github.com/PirateEra/pirate-era/wiki/How-to-build-repair-and-upgrade%3F)
+### [How to raid?](https://github.com/PirateEra/pirate-era/wiki/How-to-raid%3F)
