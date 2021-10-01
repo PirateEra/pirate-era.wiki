@@ -110,6 +110,8 @@ Zoan
 
 ## Bosses
 ### [Boss System](https://github.com/PirateEra/pirate-era/wiki/Bosses)
+### [Zoro boss](https://github.com/PirateEra/pirate-era/wiki/Zoro-boss)
+
 ## Events
 ### [Event Schedule](https://github.com/PirateEra/pirate-era/wiki/Events-schedule)
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
