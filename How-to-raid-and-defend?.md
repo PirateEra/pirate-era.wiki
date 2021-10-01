@@ -2,11 +2,19 @@ In Pirate-Era you can raid other players, and take their loot.
 
 To do so you need raiding equipment. There are 4 tools/items that allow you to raid others.
 - Cannons (Crafted inside of a bellows or advanced bellows)
-- Cannon bombs (Crafted inside of a bellows or advanced bellows)
+- Bombs (Crafted inside of a bellows or advanced bellows)
 - Handcannons (Crafted inside of a bellows or advanced bellows)
 - High tier boats (Crafted inside of a shipyard)
 - Cannonballs (Crafted inside of a bellows or advanced bellows)
 - Gunpowder (Crafted inside of a bellows or advanced bellows)
+
+### Cannonballs
+Cannonballs can be used to fire cannons or handcannons
+There are 2 types of cannonballs:
+- Iron
+- Steel
+
+The only difference between these two is the damage they deal. Iron cannonballs deal 75 damage and steel cannonballs deal 125 damage.
 
 ### Cannons
 Cannons in pirate-era are place-able raid tools. You can craft these inside of a bellows or advanced bellows.
@@ -30,4 +38,5 @@ Here is an example of the cannon inventory
 
 The arrow buttons at the left hand side can be used to aim the cannon. The middle buttons are to load gunpowder or unload the cannonball. At the right hand side you can press the X to pickup your cannon again.
 
+### Bombs
 
