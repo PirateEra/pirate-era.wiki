@@ -140,5 +140,5 @@ Zoan
 ### [Beam treasure chests](https://github.com/PirateEra/pirate-era/wiki/Beam-Treasure-chests)
 
 ## Pecurrency
-### [PEcurrencystore](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
+### [PEcurrencystore](https://github.com/PirateEra/pirate-era/wiki/PEcurrencystore)
 ### [Chest chances](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
