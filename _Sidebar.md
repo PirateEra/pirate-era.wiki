@@ -116,6 +116,8 @@ Zoan
 
 [Oden boss](https://github.com/PirateEra/pirate-era/wiki/Oden-boss)
 
+[Mihawk boss](https://github.com/PirateEra/pirate-era/wiki/Mihawk-boss)
+
 ## Events
 ### [Event Schedule](https://github.com/PirateEra/pirate-era/wiki/Events-schedule)
 ### [Auctions](https://github.com/PirateEra/pirate-era/wiki/Auction)
