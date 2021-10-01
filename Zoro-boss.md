@@ -7,8 +7,12 @@ You can fight him using the /PEboss command,
 ### Boss info
 
 Zoro 1v1 info:
+- 5000 Health
+- 50 Damage
 
 Zoro 3v1 info:
+- 12500 Health
+- 80 Damage
 
 ### Boss moves
 The zoro boss uses 4 different moves:
