@@ -7,7 +7,8 @@ You can fight him using the /PEboss command,
 ### Boss info
 
 Whitebeard 3v1 info:
-
+- 20000 Health
+- 150 Damage
 
 ### Boss moves
 The Whitebeard boss uses 6 different moves:
