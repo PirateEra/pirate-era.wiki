@@ -2,7 +2,7 @@ Gol D Roger is one of the /PEbosses
 
 You can fight him using the /PEboss command,
 
-![](https://i.postimg.cc/W3624fJg/mihawkboss.png)
+![](https://i.postimg.cc/8PTbsFx6/rogerboss.png)
 
 ### Boss info
 
