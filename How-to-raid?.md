@@ -48,3 +48,18 @@ There are 2 types of bombs:
 - Steel bombs
 
 The difference between these is the damage. Iron bombs deal 25 damage to blocks and steel bombs deal 50 damage to blocks
+
+### Handcannons
+
+Handcannons allow you to raid others from range, without placing down a cannon. The only downside of handcannons is that any cannonball shot with them **deals 50% of the damage**.
+
+To fire a handcannon you need the right equipment:
+
+- Iron handcannon:
+    - 5 gunpowder
+    - iron cannonball
+- Steel handcannon:
+    - 5 gunpowder
+    - steel cannonball
+
+**Hand cannons also only have 10 uses.**
