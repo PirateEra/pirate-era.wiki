@@ -141,4 +141,4 @@ Zoan
 
 ## Pecurrency
 ### [PEcurrencystore](https://github.com/PirateEra/pirate-era/wiki/PEcurrencystore)
-### [Chest chances](https://github.com/PirateEra/pirate-era/wiki/PEcurrency-chest-chances)
+### [PEcurrency Chest chances](https://github.com/PirateEra/pirate-era/wiki/PEcurrency-chest-chances)
