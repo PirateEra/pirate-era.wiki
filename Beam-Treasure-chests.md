@@ -2,6 +2,8 @@ Pirate-Era conquering world also offers, random treasure chests that you can spo
 
 These chests can be opened by right-clicking them
 
+Every minute, 5 random chests spawn inside of the conquerworld, these chests have a lifetime of 3 minutes
+
 **Only the chests with a beam with actually open**, the ones without a beam are either death chests or expired chests
 
 There are 4 different type of beam chests:
