@@ -4,6 +4,8 @@ When you claim your land, you get 48 hours of automatic protection, After that y
 
 To craft these items simply open up the /PEcraft menu, and craft that at the right hand side of this menu.
 
+When you hold these items and right-click them, as a crew owner or admin, it will give your claim protection.
+
 There are 3 different protection items:
 - 8 hour protection
 - 16 hour protection
