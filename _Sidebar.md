@@ -125,3 +125,4 @@ Zoan
 ### [How to raid?](https://github.com/PirateEra/pirate-era/wiki/How-to-raid%3F)
 ### [How to protect your base?](https://github.com/PirateEra/pirate-era/wiki/How-to-protect-your-base)
 ### [How to make money in the CW](https://github.com/PirateEra/pirate-era/wiki/How-to-make-money-in-the-conquering-world)
+### [Workers in the conquerworld](https://github.com/PirateEra/pirate-era/wiki/Workers-in-the-conquerworld)
