@@ -1,1 +1,0 @@
-# [Back to the main conquerworld page](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
