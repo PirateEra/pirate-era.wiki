@@ -7,8 +7,12 @@ You can fight him using the /PEboss command,
 ### Boss info
 
 Oden 1v1 info:
+- 5000 Health
+- 60 Damage
 
 Oden 3v1 info:
+- 15000 Health
+- 100 Damage
 
 
 ### Boss moves
