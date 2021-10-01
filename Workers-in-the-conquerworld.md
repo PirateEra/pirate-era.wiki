@@ -16,7 +16,7 @@ In this menu you can read about the worker info, collect the resources and toggl
 
 Worker rules:
 - You can only have a maximum of 4 workers alive at once
-- Workers do not die by skills, they can only be damaged by punches
+- Workers do not die by skills, they can only be damaged by punches (They take damage whenever punched even if the crew is protected)
 - Workers can be healed when right clicked with workerfood (can be bought in the /PEshop)
 
 Worker gather speed:
