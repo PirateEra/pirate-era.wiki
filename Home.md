@@ -9,6 +9,7 @@ Website: https://buy.pirate-era.store/
 Discord invite link: https://discord.com/invite/n7cFNaC
 
 ### Quick access links
+- [Rules](https://github.com/PirateEra/pirate-era/wiki/Rules)
 - [Event schedule](https://github.com/PirateEra/pirate-era/wiki/Events-schedule)
 - [Classes explanation](https://github.com/PirateEra/pirate-era/wiki/Classes)
 - [Devil fruits explanation](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
