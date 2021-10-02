@@ -1,5 +1,7 @@
 The conqueringworld has multiple resources, you need these resources to progress in the  game.
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=hiJnTtavcN0&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=2&t=35s)
+
 Here is a map with the biomes labeled
 ![](https://i.postimg.cc/QMCTg1Q9/labeled-CWmap.png)
 
