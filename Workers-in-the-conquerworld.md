@@ -1,5 +1,7 @@
 In the conquerworld, everyone mainly farms by hand. But at some point you can switch to workers to make your life easier.
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=6n8fng6qD-c&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=6)
+
 **Workers can be obtained in auctions**, and can afterwards be used inside of the conquerworld to passively gain resources.
 
 ![](https://i.postimg.cc/qBPgNk28/workerpicture.png)
