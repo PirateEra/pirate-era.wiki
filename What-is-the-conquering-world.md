@@ -18,6 +18,8 @@ This is an ordered list of those milestones
 Link to the dynamic map:
 http://51.195.188.31:8123
 
-The rest of the wiki page, gives more detailed information about different sections within the conqueringworld.
+**The rest of the wiki page, gives more detailed information about different sections within the conqueringworld.**
+
+**Scroll all the way down and look at the right hand side to find the pages**
 
 
