@@ -6,7 +6,7 @@ Black Markets can appear anywhere in the campaign world.
 
 A Black Market Merchant will spawn if 15 players are online or if a Black Market Token is used.
 
-The cooldown of the Black Market is 480 minutes (8 Hours).
+The cooldown of the Black Market is 3 hours (Using a token does not trigger the cooldown).
 
 Black Markets are active for 30 minutes.
 
