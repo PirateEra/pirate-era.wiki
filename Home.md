@@ -4,7 +4,7 @@ This wiki can be used by the players of Pirate-Era to help them with confusion a
 
 Server-IP: Play.Pirate-era.com (1.16.5)
 
-Website: https://buy.pirate-era.store/
+Website: https://pirate-era.com
 
 Discord invite link: https://discord.com/invite/n7cFNaC
 
