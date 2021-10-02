@@ -1,5 +1,7 @@
 There is a few requirements to claim land inside of the conquering world
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=tvxBCq88UP4&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=3)
+
 These requirements are:
 - You have to be a crew owner
 - You have to beat the last mission of the campaign
