@@ -1,5 +1,7 @@
 In the Pirate-Era conquering world you can of course get raided. Because of this there is ways to stay protected.
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=u_qvbXm6v30&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=5)
+
 When you claim your land, you get 48 hours of automatic protection, After that you will have to craft protection items to gain more.
 
 To craft these items simply open up the /PEcraft menu, and craft that at the right hand side of this menu.
