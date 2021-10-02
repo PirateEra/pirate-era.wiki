@@ -28,7 +28,7 @@ Liberation points needed to fire: 1
 
 Amount of blocks shot: 5
 
-Damage: 50% of willpower damage per block
+Damage: 75% of willpower damage per block
 
 Stamina: 50% of willpower damage
 
@@ -42,9 +42,9 @@ Description: The user shoots out destroyed remains of what his Black hole has su
 
 Liberation points needed to fire: 3
 
-Damage: 50% of willpower damage per block
+Damage: 75% of willpower damage per block
 
-Stamina: 50% of willpower damage
+Stamina: Equal to willpower damage
 
 Range: 10-20 blocks
 
