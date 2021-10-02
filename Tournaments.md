@@ -2,6 +2,8 @@ Tournaments are an event in Pirate Era which allows players to brawl it out in a
 
 The tournaments are held at the Colosseum in Dressrosa.
 
+**Tournaments need a minimum of 4 signups too start.**
+
 ## How to Signup
 
 An announcement in chat will indicate if Tournament signups are opened.
