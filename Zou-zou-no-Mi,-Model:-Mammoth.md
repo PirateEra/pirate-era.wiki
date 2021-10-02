@@ -52,7 +52,7 @@ Cooldown: 8 seconds
 
 Description: Turns the user into a Mammoth.
 
-While in Zoan mode, you are unable to regenerate stamina.
+While in Zoan mode, you regenerate only 50% of your usual stamina regeneration.
 
 **Deadly rush:**
 
