@@ -1,5 +1,7 @@
 Crafting items in Pirate-Era is quite simply, you can craft all items through in game menu's
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=hiJnTtavcN0&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=2)
+
 The first crafting menu is opened with the **/PEcraft** command.
 
 The menu looks like this
