@@ -48,7 +48,7 @@ Cooldown: 6 seconds
 
 Description: Turns the user into a Spinosaurus.
 
-While in Zoan mode, you are unable to regenerate stamina.
+While in Zoan mode, you regenerate only 50% of your usual stamina regeneration.
 
 **Spino pounce:**
 
