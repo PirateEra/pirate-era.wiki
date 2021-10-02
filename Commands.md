@@ -92,9 +92,13 @@ Description: Use this command, to check the time left on your TP booster.
 
 Description: Use this command, to turn on/off your cosmetics (only for yourself, others can still see them).
 
-**/PEdiscord**
+**/PEdiscord or /discord**
 
 Description: Use this command, to get the discord link of pirate-era.
+
+**/PEwiki or /wiki**
+
+Description: Use this command, to get the link to the wiki.
 
 **/PEgarbage**
 
