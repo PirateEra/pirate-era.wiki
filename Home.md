@@ -14,5 +14,6 @@ Discord invite link: https://discord.com/invite/n7cFNaC
 - [Classes explanation](https://github.com/PirateEra/pirate-era/wiki/Classes)
 - [Devil fruits explanation](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 - [Conquerworld explanation](https://github.com/PirateEra/pirate-era/wiki/What-is-the-conquering-world)
+- [Conquerworld tutorial videos](https://www.youtube.com/playlist?list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf)
 
 ![](https://i.postimg.cc/yxLCgRRP/pelogoo.png)
