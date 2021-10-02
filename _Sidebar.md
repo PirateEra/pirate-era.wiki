@@ -7,6 +7,7 @@
 ### [The Pirate-Era Campaign](https://github.com/PirateEra/pirate-era/wiki/Campaign)
 ### [How to travel](https://github.com/PirateEra/pirate-era/wiki/Travelling)
 ### [How to gain in game money](https://github.com/PirateEra/pirate-era/wiki/How-to-gain-money-(in-game-balance))
+### [How to create a crew](https://github.com/PirateEra/pirate-era/wiki/How-to-create-a-crew)
 ### [How to obtain Devil Fruits](https://github.com/PirateEra/pirate-era/wiki/Devil-Fruit-system)
 ### [How to obtain Cosmetics](https://github.com/PirateEra/pirate-era/wiki/Cosmetics)
 ### [What is the PEpass](https://github.com/PirateEra/pirate-era/wiki/PEpass)
