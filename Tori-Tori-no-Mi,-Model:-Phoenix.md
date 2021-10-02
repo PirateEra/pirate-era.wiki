@@ -44,7 +44,9 @@ Cooldown: 10 Seconds
 
 Description: Turns the user into a blue flaming phoenix.
 
-While in Phoenix mode, you are unable to regenerate stamina.
+While in Phoenix mode, you regenerate only 50% of your usual stamina regeneration.
+
+Whilst flying you do not regain any stamina
 
 **Flight:**
 
