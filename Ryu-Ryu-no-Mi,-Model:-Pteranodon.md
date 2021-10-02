@@ -44,7 +44,9 @@ Cooldown: 10 Seconds
 
 Description: Turns the user into a Pteranodon
 
-While in Zoan mode, you are unable to regenerate stamina.
+While in Zoan mode, you regenerate only 50% of your usual stamina regeneration.
+
+Whilst flying you do not regain any stamina
 
 **Flight:**
 
