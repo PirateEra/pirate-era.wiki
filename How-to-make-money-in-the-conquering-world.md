@@ -1,5 +1,7 @@
 The conquering world allows the main way to make money in game.
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=6n8fng6qD-c&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=6)
+
 There are a few steps you have to follow in order to get to the point of making money in the conquering world:
 - Get a decent base setup
 - Create factories (This is possible with an advanced bellows)
