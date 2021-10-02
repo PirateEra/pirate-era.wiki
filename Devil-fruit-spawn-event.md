@@ -10,7 +10,7 @@ Once the fruit spawns, it will show an announcement in chat
 
 A Devil fruit will spawn if 15 players are online or if a Devil fruit event spawn token is used.
 
-The cooldown of the Devil fruit spawn event is 3 hours.
+The cooldown of the Devil fruit spawn event is 3 hours. (Using a token does not trigger the cooldown)
 
 The fruit stays inside of the world, until it is found.
 
