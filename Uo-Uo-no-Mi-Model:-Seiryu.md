@@ -70,7 +70,9 @@ Cooldown:
 
 Description: Turns the user into a Azure dragon.
 
-While in Zoan mode, you are unable to regenerate stamina.
+While in Zoan mode, you regenerate only 50% of your usual stamina regeneration.
+
+Whilst flying you do not regain any stamina
 
 **Dragon flight:**
 
