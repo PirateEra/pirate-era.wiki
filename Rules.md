@@ -9,7 +9,7 @@
 8. Anything that could spoil belongs in spoiler-chat spoiling people on purpose is a bannable offense.
 9. When asking questions do so in english
 10. Buying in game items from players with IRL money is not allowed, and will be punished with a ban. You can however offer PEcurrency for in game items to someone
-11. No advertising pirate-era without permission from udder
+11. Advertising is allowed, when mentioning credit
 12. You are allowed to use minimaps aslong as they dont show players. If they do, then im willing to ban you for using the minimap, Ofcourse ESP is also not allowed but thats obvious
 13. Leaving non exitable area's on purpose, is a bannable offense when found out (this means u having certain items u cannot obtain without this, is bannable)
 14. Using certain spells/moves to get into a base is a bannable offense. If i get a reported video of you doing this you will be banned without question
@@ -20,5 +20,5 @@
 19. It is not allowed to build bases/walls out of chests, you can only use chests as storage. If used for anything else, it will be seen as bug abuse worthy of a ban, i will also wipe your base on the spot for doing it 
 20. Glitching into bases, is seen as bug abuse. Do not do this, don't even try to because i will ban you on the spot
 21. You are not allowed to interfere with someone else their ban, if one of your friends or whatever gets banned. Then he has to appeal for it himself. If he is unable to appeal then thats just bad luck i guess.
-22. Playing or Helping a player who has been banned, and is using a vpn/alt account to play. will get you banned without any appeal possible. Do not allow/associate with banned players to play.
+22. Playing with or Helping a player who has been banned, and is using a vpn/alt account to play. will get you banned without any appeal possible. Do not allow/associate with banned players to play.
 23. Only speak english in any pirate-era community, this means in minecraft chat and also in the discord. Do not speak any other language whatsoever.
