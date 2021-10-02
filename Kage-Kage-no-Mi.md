@@ -61,4 +61,4 @@ Duration: 25 seconds
 
 Cooldown: 60 Seconds
 
-Buff: 1.5x Damage for the birdcage user, when inside of the cage.
+Buff: 1.X and then X is calculated by the amount of shadows STR buff
