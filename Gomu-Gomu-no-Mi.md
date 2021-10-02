@@ -112,6 +112,8 @@ Cooldown: 8 Seconds
 
 Description: The user uses his legs to propel himself forward, which allows him to fly.
 
+Debuff: During flight you do not regenerate stamina
+
 Stamina: 10 per use
 
 Cooldown: 0 seconds
@@ -192,4 +194,5 @@ For gomu gomu no mi, the crouch move allows the user to switch between gears.
 **Gear fourth:**
 - Gives the user 50% damage reduction
 - Gives the user 1.25x damage buff
-- gives the user access to the gear fourth moveset
+- Gives the user access to the gear fourth moveset
+- You regenerate only 50% of your usual stamina regeneration.
