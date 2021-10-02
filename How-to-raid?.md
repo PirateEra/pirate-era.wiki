@@ -1,5 +1,7 @@
 In Pirate-Era you can raid other players, and take their loot.
 
+[Tutorial video about this subject](https://www.youtube.com/watch?v=u_qvbXm6v30&list=PL_53DaHdLU_kSiOHfHIZOO9HktfCaxEdf&index=5)
+
 To do so you need raiding equipment. There are 4 tools/items that allow you to raid others.
 - Cannons (Crafted inside of a bellows or advanced bellows)
 - Bombs (Crafted inside of a bellows or advanced bellows)
