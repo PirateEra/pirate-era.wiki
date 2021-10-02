@@ -50,7 +50,7 @@ Cooldown: 6 seconds
 
 ### Zoan Mode
 
-Description: Turns the user into a Spinosaurus.
+Description: Turns the user into a Leopard.
 
 While in Zoan mode, you regenerate only 50% of your usual stamina regeneration.
 
