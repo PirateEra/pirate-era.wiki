@@ -71,6 +71,7 @@ This only applies to users that have phoenix zoan mode activated
 - You regenerate everytime you have less than maximum health. the interval of regenerating is 1 second
 - The regeneration amount is based on your maximum hp, you regenerate 1/20th of your max hp every 1 second
 - The stamina take is based on your max stamina, it takes 1/40th of your max stamina every second
+- When regenerating health, you do not regenerate stamina
 
 This means you can fully regenerate your hp twice, if you do not spend any extra stamina on moves whilst in phoenix mode
 
