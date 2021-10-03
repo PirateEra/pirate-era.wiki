@@ -4,7 +4,7 @@ There is a few requirements to claim land inside of the conquering world
 
 These requirements are:
 - You have to be a crew owner
-- You have to beat the last mission of the campaign
+- You have to beat Marineford
 - The claim can not include any resources, or water sources
 - The claim can not include another persons claim
 - You can only have one claim, so when you claim again you have to include your old claim in the new one
