@@ -187,6 +187,7 @@ For gomu gomu no mi, the crouch move allows the user to switch between gears.
 **Gear second:**
 - Allows the user to use the gear second moveset
 - Gives the user speed 4
+- You only regenerate 75% of your normal stamina regeneration
 
 **Gear third:**
 - Allows the user to use the gear third moveset
