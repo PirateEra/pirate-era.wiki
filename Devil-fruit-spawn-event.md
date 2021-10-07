@@ -42,9 +42,9 @@ The fruit stays inside of the world, until it is found.
 
 - Zou Zou no mi, Model: Mammoth
 
-### 15% chance
-
 - Ryu Ryu no mi, Model: Spinosaurus
+
+### 15% chance
 
 - Goro Goro no mi
 
