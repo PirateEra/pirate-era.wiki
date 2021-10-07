@@ -150,8 +150,9 @@ Ryu Ryu no mi, Model: Brachiosaurus: 750,000
 
 Zou Zou no mi, Model: Mammoth: 750,000
 
+Ryu Ryu no mi, Model: Spinosaurus: 750,000
+
 ### 15% chance
-Ryu Ryu no mi, Model: Spinosaurus: 1,000,000
 
 Goro Goro no mi: 1,000,000
 
