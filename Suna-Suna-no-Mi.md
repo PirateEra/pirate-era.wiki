@@ -32,7 +32,9 @@ Cooldown: 6 seconds
 
 Description: The user touches the opponent and drains their moisture from their body.
 
-Damage: 200% of willpower damage (every 2.5 seconds it does 50% of willpower damage, aslong as it is not forcestopped)
+Damage: 
+- PLAYER ONLY: 200% of willpower damage (every 2.5 seconds it does 50% of willpower damage, aslong as it is not forcestopped)
+- MOB ONLY: Equal to willpower damage, but in 4 hits. so it deals 25% every second.
 
 Stamina: Equal to willpower damage
 
