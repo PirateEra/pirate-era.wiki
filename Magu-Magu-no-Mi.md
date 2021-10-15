@@ -60,3 +60,7 @@ Stamina: 200% of willpower damage
 Range: 15 blocks from the center
 
 Cooldown: 25 Seconds
+
+**Water walk passive:**
+
+When the user sneaks and un-sneaks extremely fast, water walk will activate, this allows the user to solidify water and walk on it.
