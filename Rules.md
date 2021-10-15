@@ -8,7 +8,7 @@
 7. Anything not listed in updates👀 or announcements📢 is not confirmed, so don't believe it.
 8. Anything that could spoil belongs in spoiler-chat spoiling people on purpose is a bannable offense.
 9. When asking questions do so in english
-10. Buying in game items from players with IRL money is not allowed, and will be punished with a ban. You can however offer PEcurrency for in game items to someone
+10. Buying/Trading in game items from players with currency other than PE items is not allowed, and will be punished with a ban. You can ofcourse offer PEcurrency for in game items to someone
 11. Advertising is allowed, when mentioning credit
 12. You are allowed to use minimaps aslong as they dont show players. If they do, then im willing to ban you for using the minimap, Ofcourse ESP is also not allowed but thats obvious
 13. Leaving non exitable area's on purpose, is a bannable offense when found out (this means u having certain items u cannot obtain without this, is bannable)
