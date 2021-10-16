@@ -14,7 +14,7 @@ Damage: Equal to willpower damage
 
 Stamina: 50% of willpower damage
 
-Range: 3 blocks around the user, and 8 blocks forward if the user is on the ground.
+Range: 3 blocks around the user, and 15 blocks forward if the user is on the ground.
 
 Cooldown: 3 Seconds
 
@@ -36,7 +36,7 @@ Damage: Equal to willpower damage
 
 Stamina: Equal to willpower damage
 
-Range: 25 blocks (for the projectile and the shockwave)
+Range: 30 blocks (for the projectile and the shockwave)
 
 Cooldown: 8 Seconds
 
