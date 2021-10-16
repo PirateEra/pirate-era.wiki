@@ -59,3 +59,13 @@ Stamina: 200% of willpower damage
 Tornado duration: 5 seconds
 
 Cooldown: 20 seconds
+
+**Dash passive:**
+
+Users with this fruit can double tap space to dash forward
+
+Amount of dash charges: 3
+
+Recharge time per dash: 2 seconds
+
+Stamina cost per dash: 20
