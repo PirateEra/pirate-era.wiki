@@ -1,3 +1,4 @@
+### **Weapon drop rates are a 1/200 chance**
 **Axe hand**
 
 Dropped by: Axehand Morgan
