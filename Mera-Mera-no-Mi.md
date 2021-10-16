@@ -61,3 +61,10 @@ Burn duration: 5 seconds
 Stamina: 50% of willpower damage for each charge
 
 Cooldown: 25 Seconds
+
+**Dash passive:**
+Users with this fruit can double tap space to dash forward
+
+Amount of dash charges: 3
+Recharge time per dash: 2 seconds
+Stamina cost per dash: 20
