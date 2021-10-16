@@ -22,7 +22,10 @@ Damage: Equal to willpower damage (3 hits of 33.3%)
 
 Stamina: 50% of willpower damage
 
-Range: 15 blocks
+Range: 
+
+- Grounded: 20 blocks
+- Non grounded: 35 blocks
 
 Cooldown: 3 seconds
 
