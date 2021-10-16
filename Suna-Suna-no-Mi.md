@@ -8,7 +8,15 @@ The 4 Suna Suna no Mi moves in order are:
 
 **Desert spada:**
 
+_Grounded version:_
+
 Description: The user shoots out a sand slice on the ground, that hurts and sucks the moisture out of the target.
+
+_Non grounded version:_
+
+Description: The user sends out a wave of sand that slices anyone in its path
+
+_Move stats:_
 
 Damage: Equal to willpower damage (3 hits of 33.3%)
 
