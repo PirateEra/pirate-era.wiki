@@ -57,3 +57,13 @@ Range: 25 blocks
 Stamina: Equal to 200% of willpower damage
 
 Cooldown: 15 seconds
+
+**Dash passive:**
+
+Users with this fruit can double tap space to dash forward
+
+Amount of dash charges: 4
+
+Recharge time per dash: 2 seconds
+
+Stamina cost per dash: 20
