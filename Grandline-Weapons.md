@@ -1,3 +1,4 @@
+### **Weapon drop rates are a 1/200 chance unless stated otherwise**
 **Metal Bat**
 
 Dropped by: Mr 9
