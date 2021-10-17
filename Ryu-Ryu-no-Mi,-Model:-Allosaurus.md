@@ -38,7 +38,7 @@ Damage: Equal to willpower damage
 
 Tornado duration: 7.5 seconds
 
-Range: 10 blocks (range of sucking players in)
+Range: 15 blocks (range of sucking players in)
 
 Stamina: Equal to willpower damage
 
