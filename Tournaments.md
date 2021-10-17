@@ -9,7 +9,7 @@ The tournaments are held at the Colosseum in Dressrosa.
 An announcement in chat will indicate if Tournament signups are opened.
 ![](https://i.gyazo.com/114cc265f263985e45d7a722d8aab8ee.png)
 
-Tournament signup cost is 10,000
+Tournament signup cost is 1000
 
 To signup to the tournament:
 * Right click Rebecca at the Colosseum entrance.
