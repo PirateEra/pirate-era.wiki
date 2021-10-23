@@ -1,3 +1,5 @@
+**These rules apply to the Pirate-Era discord and the Pirate-Era Minecraft server. Breaking these rules may result in a ban for both of these communities.**
+
 0. Have common sense and be respectful to others (This one was always here. just never written down, never expected that i had to write this down either, but i guess some people just dont have common sense)
 1. No advertising ANYTHING unless you are given permission by a staff member.
 2. No NSFW content.
