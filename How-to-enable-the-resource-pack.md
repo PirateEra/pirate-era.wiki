@@ -23,3 +23,7 @@ You will then be taken to a screen that looks like this.
 ![](https://i.postimg.cc/fbJvhYRh/prompt.png)
 
 Then once there, **you have to set your "Server Resource Packs" to Prompt**. Once you have done that, you are good to go!
+
+### What if the resource pack stays loading on 100% but never finishes?
+
+When this happens, delete your entire .minecraft folder. After doing so, it should fix the issue.
