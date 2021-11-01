@@ -18,7 +18,7 @@ Example of how you can look with cosmetics on
 
 ### How to obtain them
 You can obtain cosmetics in the following ways:
-- Beat the boss that drops them (Any boss that is related to the item, will drop the item. That means buggy drops his hat and cloak, and akainu drops his cloak and the marine cap etc.)
+- Beat the boss that drops them (Any boss that is related to the item, will drop the item. That means buggy drops his hat and cloak, and akainu drops his cloak and the marine cap etc.) **1/500 chance**
 - Open gold beam chests in the conqueringworld
 - Purchase them with PEcurrency
 - Obtain them in the PEpass
