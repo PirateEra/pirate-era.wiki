@@ -26,7 +26,7 @@ The signup time limit is 15 minutes.
 
 The rules of the Tournament are as follows:
 1. * No Eating
-2. * No using Conuqers Haki
+2. * No using Conquers Haki
 3. * All moves act as if you are inside of a claim
 4. * You lose once you are out (Have been defeated)
 5. * Time limit per fight is 3 minutes
