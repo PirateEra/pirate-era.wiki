@@ -24,3 +24,8 @@
 21. You are not allowed to interfere with someone else their ban, if one of your friends or whatever gets banned. Then he has to appeal for it himself. If he is unable to appeal then thats just bad luck i guess.
 22. Playing with or Helping a player who has been banned, and is using a vpn/alt account to play. will get you banned without any appeal possible. Do not allow/associate with banned players to play.
 23. Only speak english in any pirate-era community, this means in minecraft chat and also in the discord. Do not speak any other language whatsoever.
+24. Splitting up crews, to have 1 protected base and 1 base that allows raiding is not allowed. 
+
+This means if former members from a crew show a pattern of giving items to their former crew members, who then use those items to attack others.
+
+Then they will be punished for doing so. Of course raiding together with a crew is allowed, and trading items is as well. But if there is a pattern that shows there is an unfair advantage being created, then both crews will be punished.
