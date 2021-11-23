@@ -192,7 +192,7 @@ For gomu gomu no mi, the crouch move allows the user to switch between gears.
 **Gear third:**
 - Allows the user to use the gear third moveset
 
-**Gear fourth:**
+**Gear fourth:** (user needs above 1x str haki and above 1x def haki)
 - Gives the user 50% damage reduction
 - Gives the user 1.25x damage buff
 - Gives the user access to the gear fourth moveset
