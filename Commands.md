@@ -107,3 +107,7 @@ Description: Use this command, to get rid of unused items.
 **/PElocateworkers**
 
 Description: Use this command, to locate your workers if you have any.
+
+**/PElocatebrokenblocks**
+
+Description: Use this command, to locate any broken blocks inside of your own claim.
