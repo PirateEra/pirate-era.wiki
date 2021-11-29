@@ -36,6 +36,14 @@ Description: Use this command to travel between islands, so you can finish the c
 
 Description: Use this command to open the PEpass menu, this menu is used to gain rewards for playing pirate-era.
 
+**/PEtrade**
+
+Description: Use this command to trade with other people on the server.
+
+**/PEconvertmoney**
+
+Description: Use this command to convert balance into physical form (mainly used to trade balance in a safe way).
+
 **/PEcurrencyshop**
 
 Description: Use this command to open the PEcurrency shop, which allows you to buy cool items using PEcurrency.
