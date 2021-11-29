@@ -110,7 +110,11 @@ Description: Use this command, to locate your workers if you have any.
 
 **/PElocatebrokenblocks**
 
-Description: Use this command, to locate any broken blocks inside of your own claim.
+Description: Use this command, to locate any broken blocks inside of a 20 block radius
+
+**/PErepairbrokenblocks**
+
+Description: Use this command, to repair any broken blocks inside of a 20 block radius
 
 **/PEcrewchat**
 
