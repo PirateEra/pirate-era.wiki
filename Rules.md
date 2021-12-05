@@ -6,7 +6,7 @@
 3. No impersonation.
 4. No spreading false information.
 5. If you do not know the answer to a question, do not answer it. Bad answers are worse than no answers.
-6. Using a auto-clicker in game is a bannable offense, once banned appeal by DMing Udder.
+6. Using any form of auto-clicking in game is a bannable offense, once banned appeal by DMing Udder.
 7. Anything not listed in updates👀 or announcements📢 is not confirmed, so don't believe it.
 8. Anything that could spoil belongs in spoiler-chat spoiling people on purpose is a bannable offense.
 9. When asking questions do so in english
