@@ -29,3 +29,4 @@
 This means if former members from a crew show a pattern of giving items to their former crew members, who then use those items to attack others.
 
 Then they will be punished for doing so. Of course raiding together with a crew is allowed, and trading items is as well. But if there is a pattern that shows there is an unfair advantage being created, then both crews will be punished.
+25. Starting a war with another crew, just to be safe from other crews. And then not actually fighting the war is a bannable offense.
