@@ -1,7 +1,7 @@
 **These rules apply to the Pirate-Era discord and the Pirate-Era Minecraft server. Breaking these rules may result in a ban for both of these communities.**
 
 0. Have common sense and be respectful to others (This one was always here. just never written down, never expected that i had to write this down either, but i guess some people just dont have common sense)
-1. No advertising ANYTHING unless you are given permission by a staff member.
+1. No advertising ANYTHING in the discord or MC chat unless you are given permission by a staff member.
 2. No NSFW content.
 3. No impersonation.
 4. No spreading false information.
@@ -11,7 +11,7 @@
 8. Anything that could spoil belongs in spoiler-chat spoiling people on purpose is a bannable offense.
 9. When asking questions do so in english
 10. Buying/Trading in game items from players with currency other than PE items is not allowed, and will be punished with a ban. You can ofcourse offer PEcurrency for in game items to someone
-11. Advertising is allowed, when mentioning credit
+11. Advertising Pirate-Era is allowed, when mentioning credit
 12. You are allowed to use minimaps aslong as they dont show players. If they do, then im willing to ban you for using the minimap, Ofcourse ESP is also not allowed but thats obvious
 13. Leaving non exitable area's on purpose, is a bannable offense when found out (this means u having certain items u cannot obtain without this, is bannable)
 14. Using certain spells/moves to get into a base is a bannable offense. If i get a reported video of you doing this you will be banned without question
