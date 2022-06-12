@@ -4,9 +4,11 @@ This wiki can be used by the players of Pirate-Era to help them with confusion a
 
 Server-IP: Play.Pirate-era.com (1.16.5)
 
-Website: https://pirate-era.com
+Website: https://pirate-era.tebex.io/
 
 Discord invite link: https://discord.com/invite/n7cFNaC
+
+Dynmap: http://51.195.188.31:8123/
 
 ### Quick access links
 - [Rules](https://github.com/PirateEra/pirate-era/wiki/Rules)
