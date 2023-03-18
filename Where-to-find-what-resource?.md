@@ -25,6 +25,7 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - iron ore (Farmable with any type of **pickaxe**)
    - boar tusk (**Boar**)
    - boar meat (**Boar**)
+   - Wolf fangs (**Wolf**)
 - ### Savanna
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
