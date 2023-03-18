@@ -44,6 +44,7 @@ Here is a list of all main farmable resources. It also mentions, the tool/workbe
    - Unrefined gold (Farmable with iron/steel **pickaxe**)
    - monkey fangs (**Monkey**)
    - gorrila fur (**Gorilla**)
+   - giant spider eye (**Giant spider**)
 - ### Snow
    - woodenlog (Farmable with fist or any type of **axe**)
    - stone (Farmable with fist or any type of **pickaxe**)
